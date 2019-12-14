@@ -13,7 +13,7 @@
 - By Categories
   - Food Pantry
   - Food Bank
-  - Soup Kitchen
+  - Meal Program - Soup Kitchen
 
 
 **Map**
