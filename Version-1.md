@@ -23,7 +23,7 @@
 - Custom styled POI markers
 - Animated 'Current location' marker
 
-**Location Details**
+**Organization Details**
 - Name
 - Address
 - Category (i.e. Food Pantry/Food Bank, Soup Kitchen etc.)
