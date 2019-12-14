@@ -24,14 +24,26 @@
 - Animated 'Current location' marker
 
 **Organization Details**
-- Name
-- Address
-- Category (i.e. Food Pantry/Food Bank, Soup Kitchen etc.)
-- Distance to current location
-- Share location
-- Get Directions
-- Hours
-- Website
-- Phone
+- Read only information
+  - Name
+  - Description
+  - Address
+  - Category (i.e. Food Pantry, Food Bank, Meal Program etc.)
+  - Hours
+  - Phone
+  - Email
+  - Website
+  - Items available 
+  - Services available 
+  - Eligibility/Req.
+  - Social media
+  - Address notes (i.e. go to specific door)
+  - Distance to current location
+
+- Functions
+  - Share location
+  - Get Directions
+  - Send directions to mobile phone (maybe not V1?)
+
 - Claim Business
 - Report Issue
