@@ -11,7 +11,8 @@
 - Open at current time
 - Open at specific time
 - By Categories
-  - Food Pantry/Food Bank
+  - Food Pantry
+  - Food Bank
   - Soup Kitchen
 
 
