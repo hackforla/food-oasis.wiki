@@ -22,3 +22,15 @@
 - Custom styled POI markers
 - Animated 'Current location' marker
 
+**Location Details**
+- Name
+- Address
+- Category (i.e. Food Pantry/Food Bank, Soup Kitchen etc.)
+- Distance to current location
+- Share location
+- Get Directions
+- Hours
+- Website
+- Phone
+- Claim Business
+- Report Issue
