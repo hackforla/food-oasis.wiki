@@ -1,4 +1,4 @@
-### Registration Instructions
+### Register
 
 1. Visit: http://food-oasis.herokuapp.com/
 2. Click the burger menu on the upper left side of the App Icon
