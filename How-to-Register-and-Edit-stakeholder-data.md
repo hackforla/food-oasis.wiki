@@ -16,7 +16,7 @@
 
 ### Edit Stakeholder data
 
-1. Visit: ttp://food-oasis.herokuapp.com/stakeholders
+1. Visit: http://food-oasis.herokuapp.com/stakeholders
 2. Click the 'LOGIN' link in the upper-right of the page
 3. Specify the credentials you used to register with the app
 4. Click the 'EDIT' button
