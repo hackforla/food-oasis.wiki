@@ -12,6 +12,7 @@
   * [[PostgreSQL]]
 
 [[Deployment]]
+  * [[Releases]]
   * [[Deployment to Heroku]]
   * [[Deployment to AWS]]
 
