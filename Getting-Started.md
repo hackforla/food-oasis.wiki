@@ -103,3 +103,8 @@ Note: Node server (backend) should start before the React server (frontend/clien
 ## Alternative Environments
 See [[Development Environments]] for further information about more advanced development environments.
 
+
+***
+
+Next: [[Contributing Code]]
+
