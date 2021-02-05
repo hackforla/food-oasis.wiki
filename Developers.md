@@ -2,6 +2,7 @@
 
 [[Development]]
   * [[Getting Started with Development]]
+  * [[Contributing Code]]
   * [[Folder Organization]]
   * [[Linting]]
   * [[Running Docker]]
