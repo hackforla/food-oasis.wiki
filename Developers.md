@@ -8,7 +8,7 @@
   * [[Running Docker]]
 
 [[Database Management]]
-  * [[Local Databases]]
+  * [[Local Database]]
   * [[PostgreSQL]]
 
 [[Deployment]]
