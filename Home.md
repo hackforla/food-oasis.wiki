@@ -1,7 +1,7 @@
 # Food Oasis
 
 Food Oasis is a web application that provides information about food pantries and meal programs to food seekers. It is implemented 
-as a mult-tenant web application for websites in several different geographic areas:
+as a multi-tenant web application for websites in several different geographic areas:
 
 * [la.foodoasis.net](la.foodoasis.net) - Los Angeles County
 * [ca.foodoasis.net](ca.foodoasis.net) - Areas of California outside of LA County
@@ -15,6 +15,11 @@ If you are interested in volunteering to help enter and validate listings for yo
 
 The code base is entirely open source under the [GPL Version 2 License](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html), and is
 developed and managed by [Hack for LA](hackforla.org), a brigade of [Code for America](codeformerica.org).
+
+## Contents
+1. [About](About)
+1. [Volunteers](Volunteers)
+1. [Developers](Developers)
 
 ### Technology Used
 
