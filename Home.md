@@ -17,15 +17,11 @@ The code base is entirely open source under the [GPL Version 2 License](https://
 developed and managed by [Hack for LA](hackforla.org), a brigade of [Code for America](codeformerica.org).
 
 ## Contents
-1. [About](About)
-1. [Volunteers](Volunteers)
-1. [Developers](Developers)
 
-### Technology Used
+[About](About)
 
-- React/HTML/CSS/Javascript client using Material-UI Design Framework.
-- Node/Express Web API server
-- Postgres Relational Database
-- Docker
-- AWS
+[Volunteers](Volunteers)
+
+[Developers](Developers)
+
 
