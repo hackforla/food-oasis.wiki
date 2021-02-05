@@ -1,16 +1,16 @@
 [Technology](Technology)
 
-[Development](Development)
-  * [Getting Started with Development](Getting Started with Development)
-  * [Folder Organization](Folder Organization)
-  * [Linting](Linting)
-  * [Running Docker](Running Docker)
+[[Development]]
+  * [[Getting Started with Development]]
+  * [[Folder Organization]]
+  * [[Linting]]
+  * [[Running Docker]]
 
-[Database Management](Database Management)
-  * [Local Databases](Local Databases)
-  * [PostgreSQL](PostgreSQL)
+[[Database Management]]
+  * [[Local Databases]]
+  * [[PostgreSQL]]
 
-[Deployment](Deployment)
-  * [Deployment to Heroku](Heroku)
-  * [Deployment to AWS](AWS)
+[[Deployment]]
+  * [[Deployment to Heroku]]
+  * [[Deployment to AWS]]
 
