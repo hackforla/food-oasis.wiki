@@ -37,7 +37,7 @@ git push origin HEAD
 git push origin 0.1.0
 ```
 
-At present, Heroku is configured to detect the commit to _main_ and automatically deploy the application to production. You should navigate to <a href="https://food-oasis.herokuapp.com"> https://food-oasis.herokuapp.com</a> after giving Heroku time to deploy and verify that the application runs, and any visible release # has been incremented.
+At present, Heroku is configured to detect the commit to _main_ and automatically deploy the application to production. You should navigate to <a href="https://la.foodoasis.net"> https://la.foodoasis.net</a> after giving Heroku time to deploy and verify that the application runs (About 5 minutes), and any visible release # has been incremented.
 
 The release is now done and tagged for future reference.
 
@@ -54,7 +54,7 @@ git merge --no-ff release-0.1.0
 git push origin HEAD
 ```
 
-It will automatically be published to <a href="https://food-oasis-dev.herokuapp.com"> https://food-oasis-dev.herokuapp.com</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
+It will automatically be published to <a href="https://devla.foodoasis.net"> https://devla.foodoasis.net</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch
 
 - We are now done with this release and can delete the release branch:
 
@@ -116,7 +116,7 @@ git tag -a 0.1.1 -m "Release version 0.1.1"
 git push origin HEAD
 ```
 
-At present, Heroku is configured to detect the commit to _main_ and automatically deploy the application to production. You should navigate to <a href="https://food-oasis.herokuapp.com"> https://food-oasis.herokuapp.com</a> after giving Heroku time to deploy and verify that the application runs, and any visible release # has been incremented.
+At present, Heroku is configured to detect the commit to _main_ and automatically deploy the application to production. You should navigate to <a href="https://la.foodoasis.net"> https://la.foodoasis.net</a> after giving Heroku time to deploy and verify that the application runs, and any visible release # has been incremented.
 
 The hotfix is now done and tagged for future reference.
 
@@ -133,7 +133,7 @@ git merge --no-ff hotfix-0.1.1
 git push origin HEAD
 ```
 
-It will automatically be published to <a href="https://food-oasis-dev.herokuapp.com"> https://food-oasis-dev.herokuapp.com</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
+It will automatically be published to <a href="https://devla.foodoasis.net"> https://devla.foodoasis.net</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch.
 
 - We are now done with this release and can delete the release branch:
 
