@@ -3,7 +3,7 @@
 [[Development]]
   * [[Getting Started with Development]]
   * [[Contributing Code]]
-  * [[Folder Organization]]
+  * [[Monorepo Organization]]
   * [[Linting]]
   * [[Running Docker]]
 
