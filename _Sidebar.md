@@ -1,9 +1,9 @@
-[Home](Home)
+[[Home]]
 
 ***
 
-[About](About)
+[[About]]
 
-[Volunteers](Volunteers)
+[[Volunteers]]
 
-[Developers](Developers)
+[[Developers]]
