@@ -1,3 +1,3 @@
-[[Register]]
+[[Registration and Login]]
 
 [[Forgot Password]]
