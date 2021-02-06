@@ -6,6 +6,7 @@
   * [[Monorepo Organization]]
   * [[Linting]]
   * [[Running Docker]]
+  * [[Load Testing]]
 
 [[Database Management]]
   * [[Local Database]]
