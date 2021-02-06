@@ -1,6 +1,6 @@
 [Technology](Technology)
 
-[[Development]]
+Development
   * [[Getting Started]]
   * [[Contributing Code]]
   * [[Monorepo Organization]]
@@ -8,11 +8,11 @@
   * [[Docker]]
   * [[Load Testing]]
 
-[[Database Management]]
+Database Management
   * [[Local Database]]
   * [[PostgreSQL]]
 
-[[Deployment]]
+Deployment
   * [[Releases]]
   * [[Deployment to Heroku]]
   * [[Deployment to AWS]]
