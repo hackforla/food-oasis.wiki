@@ -11,6 +11,7 @@ Development
 Database Management
   * [[Local Database]]
   * [[PostgreSQL]]
+  * [[Database Migrations]]
 
 Deployment
   * [[Releases]]
