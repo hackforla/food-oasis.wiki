@@ -18,10 +18,12 @@ developed and managed by [Hack for LA](hackforla.org), a brigade of [Code for Am
 
 ## Contents
 
-[About](About)
+[[About]]
 
-[Volunteers](Volunteers)
+[[Volunteers]]
 
-[Developers](Developers)
+[[Developers]]
+
+[[User Stories]]
 
 
