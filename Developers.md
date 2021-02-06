@@ -5,7 +5,7 @@
   * [[Contributing Code]]
   * [[Monorepo Organization]]
   * [[Linting]]
-  * [[Running Docker]]
+  * [[Docker]]
   * [[Load Testing]]
 
 [[Database Management]]
