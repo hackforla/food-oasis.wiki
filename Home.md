@@ -20,10 +20,8 @@ developed and managed by [Hack for LA](hackforla.org), a brigade of [Code for Am
 
 [[About]]
 
+[[User Stories]]
+
 [[Volunteers]]
 
 [[Developers]]
-
-[[User Stories]]
-
-
