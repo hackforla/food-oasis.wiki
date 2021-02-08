@@ -26,4 +26,4 @@ The Food Oasis application currently supports the following types of users. Exce
 
 [[Review Submitted Edits]] (Administrator, Coordinator)
 
-[[Verify Organizations and Submit for Approval]] (Data Entry Users)
+[[Verify Organizations and Submit for Approval|Verify Organizations User Story]] (Data Entry Users)
