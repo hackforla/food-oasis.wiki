@@ -12,7 +12,7 @@ The Food Oasis application currently supports the following types of users. Exce
 **Security Administrator:** A user assigned the Security Administrator Role has the ability to grant or revoke the Administrator, Coordinator or Data Entry roles from other users
 
 ## Primary User Stories
-[[Find Food|Find Food User Story]] (All Users)
+[[Find Food|Find Food User Story]] (Primarily Food Seeker, but other roles can access)
 
 [[Registration and Login]] (Data Entry Users, Administrators, Coordinators, Security Administrators)
 
