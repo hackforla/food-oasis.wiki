@@ -7,6 +7,7 @@ Development
   * [[Linting]]
   * [[Docker]]
   * [[Load Testing]]
+  * [[Google Tag Manager]]
 
 Database Management
   * [[Local Database]]
