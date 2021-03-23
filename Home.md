@@ -3,11 +3,11 @@
 Food Oasis is a web application that provides information about food pantries and meal programs to food seekers. It is implemented 
 as a multi-tenant web application for websites in several different geographic areas:
 
-* [la.foodoasis.net](la.foodoasis.net) - Los Angeles County
-* [ca.foodoasis.net](ca.foodoasis.net) - Areas of California outside of LA County
-* [hi.foodoasis.net](hi.foodoasis.net) - The Hawaiian Islands
-* [or.foodoasis.net](or.foodoasis.net) - Oregon
-* [mckinney.foodoasis.net](or.foodoasis.net) - McKinney, TX
+* [la.foodoasis.net](https://la.foodoasis.net) or [foodoasis.la](https://foodoasis.la) - Los Angeles County
+* [ca.foodoasis.net](https://ca.foodoasis.net) - Areas of California outside of LA County
+* [hi.foodoasis.net](https://hi.foodoasis.net) - The Hawaiian Islands
+* [or.foodoasis.net](https://or.foodoasis.net) - Oregon
+* [mckinney.foodoasis.net](https://or.foodoasis.net) - McKinney, TX
 
 
 The Los Angeles site is populated with vetted information on over 500 pantries and meal programs in Los Angeles County. At this time (Feb 2021), the
