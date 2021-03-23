@@ -7,7 +7,7 @@ as a multi-tenant web application for websites in several different geographic a
 * [ca.foodoasis.net](https://ca.foodoasis.net) - Areas of California outside of LA County
 * [hi.foodoasis.net](https://hi.foodoasis.net) - The Hawaiian Islands
 * [or.foodoasis.net](https://or.foodoasis.net) - Oregon
-* [mckinney.foodoasis.net](https://or.foodoasis.net) - McKinney, TX
+* [mckinney.foodoasis.net](https://mckinney.foodoasis.net) - McKinney, TX
 
 
 The Los Angeles site is populated with vetted information on over 500 pantries and meal programs in Los Angeles County. At this time (Feb 2021), the
