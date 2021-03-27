@@ -12,6 +12,9 @@ These sites are currently in the process of gathering and verifying their local 
 In Los Angeles County, Hack for LA has partnered with [LAWorks](http://laworks.org) to recruit and train volunteers that help us verify listings by making phone calls, sending emails and using social media to contact each pantry or meal program. Each site is responsible for determining how to validate their listings and managing volunteers, if necessary, to keep their listings up-to-date.
 
 [[About Food Insecurity]]
+
 [[Food Rescue]]
-[[Pantries and Meal Programs]]]
-[[Recommended Reading]]]
+
+[[Pantries and Meal Programs]]
+
+[[Recommended Reading]]
