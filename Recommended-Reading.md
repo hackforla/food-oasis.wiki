@@ -14,4 +14,4 @@ Reading resources to learn more about food insecurity:
 
 **UX Research Resources**
 
-*[Standardized survey tools used by and recommended by the research wing of the USDA for studying food insecurity](https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/survey-tools/)
+* [Standardized survey tools used by and recommended by the research wing of the USDA for studying food insecurity](https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/survey-tools/)
