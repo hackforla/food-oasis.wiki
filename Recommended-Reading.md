@@ -17,9 +17,6 @@ Reading resources to learn more about food insecurity:
 (https://www.feedingamerica.org/research)
 
 
-Feeding America shares information at county and regional level, and for some representative cities in US. This could be especially helpful for brigades in other cities that are trying to understand their own problem spaces.
-
-It could be useful for FOLA research teams (e.g. creating a screening tool, or gathering background for informational interviews with people working in food insecurity).
-
-This page provides standardized survey tools used by and recommended by the research wing of the USDA for studying food insecurity:
-https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/survey-tools/
+**UX Research Resources**
+*[Standardized survey tools used by and recommended by the research wing of the USDA for studying food insecurity]
+(https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/survey-tools/)
