@@ -13,4 +13,5 @@ Reading resources to learn more about food insecurity:
 * [Reinventing Food Banks and Pantries: New Tools to End Hunger](https://www.amazon.com/Reinventing-Food-Banks-Pantries-Hunger/dp/1642831530/ref=sr_1_1?crid=23U0YUATD2CRH&dchild=1&keywords=reinventing+food+banks+and+pantries&qid=1616454466&s=books&sprefix=reinventing+food+banks+and+pantries%2Caps%2C238&sr=1-1)
 
 **UX Research Resources**
+
 *[Standardized survey tools used by and recommended by the research wing of the USDA for studying food insecurity](https://www.ers.usda.gov/topics/food-nutrition-assistance/food-security-in-the-us/survey-tools/)
