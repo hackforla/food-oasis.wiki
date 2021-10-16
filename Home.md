@@ -22,6 +22,8 @@ developed and managed by [Hack for LA](hackforla.org), a brigade of [Code for Am
 
 [[About]]
 
+[[Embedding Food Oasis in Your Web Site]]
+
 [[User Stories]]
 
 [[Volunteers]]
