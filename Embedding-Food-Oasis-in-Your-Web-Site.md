@@ -36,3 +36,5 @@ The resulting page should look like this:
 ![image](https://user-images.githubusercontent.com/9939032/139506679-5521701d-30df-4dd2-a83f-77b3de6aaf09.png)
 
 The above code is to access the Los Angeles version of Food Oasis. You may use some of the other regions by substituding the appropriate URL, as shown on this wiki's [[Home]] Page. For example, the url for the src attribute should be "https://hi.foodoasis.net/widget" for Hawaii.
+
+As an example of a site where the Food Oasis app is embeddded, see https://www.hackforla.org/projects/food-oasis
