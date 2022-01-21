@@ -6,7 +6,7 @@ as a multi-tenant web application for websites in several different geographic a
 * [la.foodoasis.net](https://la.foodoasis.net) or [foodoasis.la](https://foodoasis.la) - Los Angeles County
 * [ca.foodoasis.net](https://ca.foodoasis.net) - Areas of California outside of LA County
 * [hi.foodoasis.net](https://hi.foodoasis.net) - The Hawaiian Islands
-* [or.foodoasis.net](https://or.foodoasis.net) - Oregon
+* [sb.foodoasis.net](https://sb.foodoasis.net) - Santa Barbara County
 * [mckinney.foodoasis.net](https://mckinney.foodoasis.net) - McKinney, TX
 
 
