@@ -79,8 +79,9 @@ The simplest way to get started is to run the application on your machine native
    ```
 1. Install the client (React) dependencies:
    ```
-   npm install
+   npm install --legacy-peer-deps
    ```
+   (The --legacy-peer-deps option allows version 18 of React to be used with dependencies that have not explicitly had their peer dependencies set to include newer versions of React.)
 
 ### To Run the React/Node Application
 
