@@ -39,7 +39,8 @@ The above code is to access the Los Angeles version of Food Oasis. You may use s
 
 As an example of a site where the Food Oasis app is embedded, see https://www.hackforla.org/projects/food-oasis
 
-## Showing a Neighborhood Boundary on an Embedded Widget (LA tenant only at this time)
+## Showing a Neighborhood Boundary on an Embedded Widget
+(Only supported on the Los Angeles site at this time)
 
 If you append a neighborhood council query string parameter to the URL, the map will show a shaded region representing the corresponding Los Angeles neighborhood council boundary, and center the map on the centroid of the neighborhood, for example, the URL
 ```
