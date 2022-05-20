@@ -37,4 +37,15 @@ The resulting page should look like this:
 
 The above code is to access the Los Angeles version of Food Oasis. You may use some of the other regions by substituding the appropriate URL, as shown on this wiki's [[Home]] Page. For example, the url for the src attribute should be "https://hi.foodoasis.net/widget" for Hawaii.
 
-As an example of a site where the Food Oasis app is embeddded, see https://www.hackforla.org/projects/food-oasis
+As an example of a site where the Food Oasis app is embedded, see https://www.hackforla.org/projects/food-oasis
+
+## Showing a Neighborhood Boundary on an Embedded Widget (LA tenant only at this time)
+
+If you append a neighborhood council query string parameter to the URL, the map will show a shaded region representing the corresponding Los Angeles neighborhood council boundary, and center the map on the centroid of the neighborhood, for example, the url
+```
+https://la.foodoasis.net/widget?neighborhood_id=78
+```
+Will outline the South Central LA neighborhood.  For a list of the Neighborhoods in Los Angeles, see [Neighborhood Councils Data Set], (https://data.lacity.org/City-Infrastructure-Service-Requests/Neighborhood-Councils-Certified-/fu65-dz2f), display the data in Table Form on that site, and find the value in the nc-id column for the neighborhood of interest. For example, our test page for the widget looks like this:
+
+![image](https://user-images.githubusercontent.com/9939032/169425031-4207be0a-e065-43a9-bb0d-0dfd63d087c0.png)
+where the dashed region shows the South Central Neighborhood boundary.
