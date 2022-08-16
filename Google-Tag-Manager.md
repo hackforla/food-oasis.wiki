@@ -1,3 +1,13 @@
+## Tag Manager Account Access
+The Google Tag Manger for the Food Oasis website can be accessed by logging into the Chrome browser under the foodoasis@hackforla.org account (using the credentials in the 1Password Food Oasis DevOps vault). Then open a new browser window and type the url `tagmanager.google.com` in the address bar. This should take you to the home page, which might look something like this:
+
+![image](https://user-images.githubusercontent.com/9939032/185004581-ebc75de8-797d-4811-841a-77bca142f576.png)
+
+Clicking on the Container Name "Food Oasis Tag Manager" will navigate to the Tag Mangager Screen for Food Oasis.
+
+If you contact John Darragh, access can also be granted to your individual email account, so you can view it from your own Chrome profile.
+
+## Implementation
 We use the NPM module react-gtm-module, version 2.0.11 to integrate Google Tag Manager with react. The basic tag is set up in the index.js component [here](https://github.com/hackforla/food-oasis/blob/develop/client/src/index.js). This sends the built-in GTM tags.
 
 Note that React creates a Single Page Application, so there is typically only one "page view" when the app is first loaded, Navigating between views within the app is not considered a new "page view" in GTM out of the box, since it does not request a new page from the server. Instead React uses react-router and "client-side routing" to switch between views by swapping in different components within the page from javascript that is previously downloaded to the client.  This is handled by something called "react router", which modifies the browser history (and hence the path part of the url). It's possible to raise tags when the client-side history changes, but I don't think we have done that on this project yet.
