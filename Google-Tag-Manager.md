@@ -29,3 +29,6 @@ Which will raise a custom event called "viewDetail", which can be used as a trig
 * Clicking on the "Call" Button on the StakeholderPreview Panel will raise the "dialPhone" event.
 
 These custom events allow us to tag when a user uses the application to view the details of an org, or ask for directions, or dial the phone - these are the closest thing we have to a "conversion" in Food Oasis, as far as I can tell.
+
+## Tag Assistant Debug Mode
+Click [here](https://support.google.com/tagassistant/answer/10039345#zippy=%2Cin-this-article) for instructions.
