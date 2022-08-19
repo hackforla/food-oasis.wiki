@@ -4,4 +4,4 @@ The following URLs are for the shared development environment which gets deploye
 * [devca.foodoasis.net](https://devca.foodoasis.net) - Areas of California outside of LA County
 * [devhi.foodoasis.net](https://devhi.foodoasis.net) - The Hawaiian Islands
 * [devsb.foodoasis.net](https://devsb.foodoasis.net) - Santa Barbara County
-* [devmckinney.foodoasis.net](https://devmckinney.foodoasis.net) - McKinney, TX
+* [devmck.foodoasis.net](https://devmck.foodoasis.net) - McKinney, TX
