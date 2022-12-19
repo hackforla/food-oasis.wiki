@@ -30,12 +30,12 @@ There should be an image named `fola`.
 ## Run the Full-Stack Container
 
 You can run this this container using the environment variables from the server/.env file.
-**First make sure the correct database connection information is uncommented in the server/.env file. ** 
+**First make sure the correct database connection information is uncommented in the server/.env file.**
 If you are using the connection information for a remote database (not localhost),
 the command to run is:
 
 ```
-docker run -p 5001:5001 --env-file server/.env  fola
+docker run -p 5002:5001 --env-file server/.env  fola
 ```
 
 If you want to use a Postgres database on your own machine as described in [[Local Database]], the docker container
@@ -43,7 +43,7 @@ running the web app requires you to overwrite the POSTGRES_HOST setting with
 a special syntax that allows the container to reference the localhost server:
 
 ```
-docker run -p 5001:5001 \
+docker run -p 5002:5001 \
  --env-file server/.env -e "POSTGRES_HOST=host.docker.internal" fola
 ```
 
@@ -52,4 +52,4 @@ any output from the server in the terminal window, and the docker container will
 run the container in a detached mode by adding the `-d` option after `run`. Then the application will run silently in the detached mode, and you will need to manipulate it with standard docker commands to stop, remove, start or view logs
 from the container.
 
-You can now enter http://localhost:5001 in your browser to exercise the docker-hosted application. If you wanted to deploy to a different port, you could, for example change the -p option in the above docker run commands to `-p 5002:5001` to publish to http://localhost:5002.
+You can now enter http://localhost:5002 in your browser to exercise the docker-hosted application (The port mapping -p 5002:5001 maps the container port 5001 to the localhost port 5002, to allow you to run your dev environment on port 5001). 
