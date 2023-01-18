@@ -32,7 +32,9 @@ This will install the database engine itself, as well as _pgAdmin_, a good admin
 to Postgres databases, view data, etc.
 
 To use these utilities from your terminal, you will need to add the appropriate folder to
-your path. On a Mac, I needed to add
+your path. 
+
+**On a Mac**, I needed to add
 
 ```
 PATH=/Library/PostgreSQL/11/bin:$PATH
@@ -40,7 +42,7 @@ PATH=/Library/PostgreSQL/11/bin:$PATH
 
 to my .bash_profile file.
 
-On Windows, go to the Control Panel -> System Properties => Advanced Tab => Environment Variables Button => **Select the PATH variable** and click the Edit button, then click the New button to add
+**On Windows**, go to the Control Panel -> System Properties => Advanced Tab => Environment Variables Button => **Select the PATH variable** and click the Edit button, then click the New button to add
 
 ```
 C:\Program Files\PostgreSQL\12\bin
