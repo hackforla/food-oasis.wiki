@@ -40,12 +40,12 @@ PATH=/Library/PostgreSQL/11/bin:$PATH
 
 to my .bash_profile file.
 
-On Windows, go to the Control Panel -> System Properties => Advanced Tab => Environment Variables Button => Select the Path variable and click the Edit button, then click the New button to add
+On Windows, go to the Control Panel -> System Properties => Advanced Tab => Environment Variables Button => **Select the PATH variable** and click the Edit button, then click the New button to add
 
 ```
 C:\Program Files\PostgreSQL\12\bin
 ```
-(you may need to modify this path depneding on the Postgres version) to your path.
+(you may need to modify this path depending on the Postgres version) to your path.
 
 ## Connecting to Postgres from psql
 
