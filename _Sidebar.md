@@ -6,6 +6,8 @@
 
 [[Community]]
 
+[[Writing Content for Food Oasis]]
+
 [[Embedding Food Oasis in Your Web Site]]
 
 [[Volunteers]]
