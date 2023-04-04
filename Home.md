@@ -4,7 +4,6 @@ Food Oasis is a web application that provides information about food pantries an
 as a multi-tenant web application for websites in several different geographic areas:
 
 * [la.foodoasis.net](https://la.foodoasis.net) or [foodoasis.la](https://foodoasis.la) - Los Angeles County
-* [ca.foodoasis.net](https://ca.foodoasis.net) - Areas of California outside of LA County
 * [hi.foodoasis.net](https://hi.foodoasis.net) - The Hawaiian Islands
 * [sb.foodoasis.net](https://sb.foodoasis.net) - Santa Barbara County
 * [mck.foodoasis.net](https://mck.foodoasis.net) - McKinney, TX
