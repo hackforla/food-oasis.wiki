@@ -29,7 +29,7 @@ developed and managed by [Hack for LA](hackforla.org), a brigade of [Code for Am
 
 [[User Stories]]
 
-[[data-validation-Volunteers]]
+[[Data Validation Volunteers]]
 
 [[Developers]]
 
