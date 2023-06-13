@@ -20,7 +20,7 @@ For example, the follow HTML page will display a minimal page with Food Oasis em
     <h1>HTML Page Hosting Food Oasis</h1>
     <div style="height: 80vh">
       <iframe
-        src="http://la.foodoasis.net/widget"
+        src="https://la.foodoasis.net/widget"
         width="100%"
         height="100%"
         style="margin: 0; border: 2px solid #336699; box-sizing: border-box"
