@@ -29,27 +29,45 @@ We have implemented git commit hooks that automatically run static code analysis
 git push origin HEAD
 ```
 
-4. When an issue is completed and is ready for a pull request, first add and commit your latest changes as in Step 3 above, then make sure your code has the latest code from the _develop_ branch by pulling from the develop branch. This is to ensure merge conflicts are in your local envinronment, which is easier to clean up, than in GitHub:
+4. When an issue is completed and ready for a pull request, first add and commit your latest changes as in Step 3 above, then make sure your code has the latest code from the _develop_ branch by switching to the develop branch, then pulling. This is to ensure merge conflicts are in your local environment, which is easier to clean up than in GitHub:
 
 ```
+git checkout develop
 git pull origin develop
 ```
 
-5. Resolve any merge conflicts and _run the application_ (client and server) to be sure that the application builds correctly before proceeding. Then push your changes to your feature branch on the github repo:
+5. Now it's time to rebase. Rebasing ensures that there is only one commit for your issue, which keeps the develop branch clean. First switch to the your branch and start the rebasing in the terminal:
 
 ```
-git push origin HEAD
+git checkout [your_branch]
+git rebase -i develop
 ```
 
-6. Go to the [GitHub repository for Food Oasis](https://github.com/hackforla/food-oasis). There are three options:
+Here you will squash all your commits into the first one. Type `i` for insert mode and replace every `pick` (except the first one) with `s` for `squash`. Press `esc` then type `x:` to continue.
+
+If you have any conflicts, you will have to resolve them now, then type `git rebase --continue` to continue. If you have no conflicts, it will continue automatically.
+
+On the next screen in the terminal, you can remove the first two commented lines. Go to each line you want to delete and type `dd` to delete. After you delete the first two lines, you should be left with the first commit message at the top. Press `esc` then type `x:` to continue.
+
+6. At this point you should be done with rebasing. _Run the application_ (client and server) to be sure that the application builds correctly before proceeding. Then force push your changes to your feature branch on the github repo:
+
+```
+git push origin HEAD --force
+```
+
+7. Go to the [GitHub repository for Food Oasis](https://github.com/hackforla/food-oasis). There are three options:
 
 - Click on "Compare & pull request" button underneath the "commits branches releases environment contributors" box.
 - Click on the "New Pull Request" button underneath the "commits branches releases environment contributors" box and underneath "Your recently pushed branches" section.
 - Click on the "Pull Request" tab and press "New Pull Request"
 
-7. In "Comparing Changes", switch the "compare" (right button) to your branch name. Make sure the "base" (left button) is on the _develop_ branch. Double check the changes you've made down below, and click "Create pull request". Make sure the description of your changes is reflected in the Pull Request, e.g.
+8. In "Comparing Changes", switch the "compare" (right button) to your branch name. Make sure the "base" (left button) is on the _develop_ branch. Double check the changes you've made down below, and click "Create pull request". Make sure the description of your changes is reflected in the Pull Request, e.g.
    "Start to incorporate Storybook and LADOT theme (colors, logos and headers)".
 
-8. Click on "Create Pull Request" and wait for someone to review to merge your changes!
+You will also want to add `- Closes #[your_issue_number]`. This will automatically move your card on the board to the Quality Assurance column.
 
-9. Once your PR has been reviewed, accepted and merged to the develop branch, it will automatically be published to <a href="https://devla.foodoasis.net"> https://devla.foodoasis.net</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch. Deployment may take several minutes. You can check the [Actions Tab](https://github.com/hackforla/food-oasis/actions) of the GitHub repo to confirm successful deployment.
+9. Click on "Create Pull Request" and wait for someone to review to merge your changes!
+
+10. Once your PR has been reviewed, approved and merged to the develop branch, it will automatically be published to <a href="https://devla.foodoasis.net"> https://devla.foodoasis.net</a>. Please be sure to run the application here and make sure your changes are reflected in this deployed version of the develop branch. Deployment may take several minutes. You can check the [Actions Tab](https://github.com/hackforla/food-oasis/actions) of the GitHub repo to confirm successful deployment.
+
+If your issue included any design changes, add a comment to your card with screenshots for the designers to review.
