@@ -43,11 +43,11 @@ git checkout [your_branch]
 git rebase -i develop
 ```
 
-Here you will squash all your commits into the first one. Type `i` for insert mode and replace every `pick` (except the first one) with `s` for `squash`. Press `esc` then type `x:` to continue.
+Here you will squash all your commits into the first one. Type `i` for insert mode and replace every `pick` (except the first one) with `s` for `squash`. Press `esc` then type `:x` to continue.
 
 If you have any conflicts, you will have to resolve them now, then type `git rebase --continue` to continue. If you have no conflicts, it will continue automatically.
 
-On the next screen in the terminal, you can remove the first two commented lines. Go to each line you want to delete and type `dd` to delete. After you delete the first two lines, you should be left with the first commit message at the top. Press `esc` then type `x:` to continue.
+On the next screen in the terminal, you can remove the first two commented lines. Go to each line you want to delete and type `dd` to delete. After you delete the first two lines, you should be left with the first commit message at the top. Press `esc` then type `:x` to continue.
 
 6. At this point you should be done with rebasing. _Run the application_ (client and server) to be sure that the application builds correctly before proceeding. Then force push your changes to your feature branch on the github repo:
 
