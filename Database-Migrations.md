@@ -14,7 +14,7 @@ npm run migrate create add-books-table
 ```
 from the server folder.
 This will output a migration file called \<timestamp\>-add-books-table.js in the
-[migrations](./server/migrations) directory that can be filled out with the create
+[migrations](https://github.com/hackforla/food-oasis/tree/develop/server/migrations) directory that can be filled out with the create
 table definition.
 
 Read `node-pg-migrate`
