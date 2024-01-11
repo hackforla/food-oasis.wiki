@@ -3,7 +3,7 @@ Changes to database are run with the migration package
 
 ## Prerequisites
 `node-pg-migrate` uses the connection parameters set in
-[./server/db/config.js](./server/db/config.js), which are sourced from the `.env` in the server folder
+[./server/db/config.js](https://github.com/hackforla/food-oasis/blob/develop/server/db/config.js), which are sourced from the `.env` in the server folder
 of the repo. See [.env.sample](.env.sample) for example of this.
 
 ## Create a New Migration
