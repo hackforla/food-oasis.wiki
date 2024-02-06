@@ -85,7 +85,7 @@ POSTGRES_PASSWORD=pgpass
 
 though we will install a database named _food_ below.
 
-If you are running on Windows, you will need to add the postgres bin directory to your Windows PATH environment variable. For me, the path to be added was `C:\Program Files\PostgreSQL\13\bin`. This allow the Git Bash or cmd shell to find the psql command.
+If you are running on Windows, you will need to add the postgres bin directory to your Windows PATH environment variable. The path to be added  is `C:\Program Files\PostgreSQL\<version number>\bin`. Swap `<version number>` with the installed Postgres version. This allow the Git Bash or cmd shell to find the psql command.
 
 ## Create an empty Database
 
@@ -94,7 +94,7 @@ If you are running on Windows, you will need to add the postgres bin directory t
 If you followed the above instructions for installing natively, then you can connect via the psql utility and create a new database named foodoasis like this:
 
 ```
-$ psql --host localhost --port 5433 --username postgres --password
+$ psql --host localhost --port 5432 --username postgres
 psql (12.3)
 WARNING: Console code page (437) differs from Windows code page (1252)
          8-bit characters might not work correctly. See psql reference
@@ -107,12 +107,16 @@ psotgres=# \q
 
 $
 ```
+If you installed using Docker, then pass in port 5433 to connect via the psql utility.
+```
+$ psql --host localhost --port 5433 --username postgres
+```
 
 Alternatively, you can use a tool like DBeaver or pgAdmin to create a database named `food` with the default database creation settings.
 
 ## Load the Food Oasis Sample Database
 
-A script file to populate the sample database can be found at /db/demo-db/foodoasis.sql. To use psql to run this script, run the following command from your terminal in the root directory:
+A script file to populate the sample database can be found at /db/demo-db/foodoasis.sql. To use psql to run this script, run the following command from your terminal in the `server` directory:
 
 ```
 psql -f db/demo-db/foodoasis.sql --host localhost --port 5433 --username postgres --dbname food
@@ -125,7 +129,7 @@ If you don't want to use psql to load the sample database, you can use DBeaver, 
 
 ### Connecting the Application and Migrations
 
-Getting the TDM application and migrations to connect to your local database is primarily a matter of getting the related .env settings set up properly for your local database. If you followed the above instructions for local database installation, the environment variables for using the Local Database will be
+Getting the Food Oasis application and migrations to connect to your local database is primarily a matter of getting the related .env settings set up properly for your local database. If you followed the above instructions for local database installation, the environment variables for using the Local Database will be
 
 ```
 POSTGRES_HOST=localhost
@@ -141,7 +145,7 @@ Since I tend to switch around which local database I am using and also occasiona
 
 ### Apply Database Migrations
 
-Open a terminal on the root drive of the repo and run
+Open a terminal on the `server` directory of the repo and run
 
 ```
 npm run migrate up
@@ -156,8 +160,8 @@ At this point, you should be able to run the application as usual, and it will b
 When you need to make changes to the database schema or reference data, you will need to write a new
 migration script to effect the changes you want and try it out with your local database.
 
-See [Database Migrations](https://github.com/hackforla/food-oasis/wiki/Database-Migrations) for instructions on how to work with migrations.
+See [Database-Migrations] for instructions on how to work with migrations.
 
 When you submit your PR, the migration file will be included in your PR and get saved to the develop branch in the repo. The developer who merges to the develop branch should then be able to run migrations against the shared development database to apply your changes as part of the merge.
 
-If for any reason, you corrupt your local database, you can simply drop the foodoasis database from your Local Database Server, re-create it empty and run migrations again to start over.
+If for any reason, you corrupt your local database, you can simply drop the foodoasisdb database from your Local Database Server, re-create it empty and run migrations again to start over.
