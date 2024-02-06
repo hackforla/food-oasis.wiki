@@ -156,7 +156,7 @@ At this point, you should be able to run the application as usual, and it will b
 When you need to make changes to the database schema or reference data, you will need to write a new
 migration script to effect the changes you want and try it out with your local database.
 
-See [Database Migrations](/doc/migrations.md) for instructions on how to work with migrations.
+See [Database Migrations](https://github.com/hackforla/food-oasis/wiki/Database-Migrations) for instructions on how to work with migrations.
 
 When you submit your PR, the migration file will be included in your PR and get saved to the develop branch in the repo. The developer who merges to the develop branch should then be able to run migrations against the shared development database to apply your changes as part of the merge.
 
