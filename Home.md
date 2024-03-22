@@ -15,7 +15,7 @@ Los Angeles and McKinney, TX sites are populated with verified listings, while o
 If you are interested in volunteering to help enter and validate listings for your area, establish a new site for a new area, or are a developer wishing to contribute your effort to improve the application's functionality, please contact us!
 
 The code base is entirely open source under the [GPL Version 2 License](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html) and is
-developed and managed by [Hack for LA](hackforla.org), a project under Civic Tech Structure [https://www.civictechstructure.org]).
+developed and managed by [Hack for LA](https://www.hackforla.org/), a project under [Civic Tech Structure](https://www.civictechstructure.org).
 
 ## Contents
 
