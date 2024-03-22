@@ -9,7 +9,7 @@ as a multi-tenant web application for websites in several different geographic a
 * [mck.foodoasis.net](https://mck.foodoasis.net) - McKinney, TX
 
 
-The Los Angeles site is populated with vetted information on over 500 pantries and meal programs in Los Angeles County. At this time (March 2021), the
+The Los Angeles site is populated with vetted information on over 2100 pantries and meal programs in Los Angeles County. At this time (March 2024), the
 Los Angeles and McKinney, TX sites are populated with verified listings, while other sites have little or no validated entries. Each site's data is only as good as the data entered by volunteers for the area.
 
 If you are interested in volunteering to help enter and validate listings for your area, establish a new site for a new area, or are a developer wishing to contribute your effort to improve the application's functionality, please contact us!
