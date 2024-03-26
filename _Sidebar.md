@@ -10,7 +10,7 @@
 
 [[Embedding Food Oasis in Your Web Site]]
 
-[[Volunteers]]
+[[Joining the Team]]
 
 [[Developers]]
 
