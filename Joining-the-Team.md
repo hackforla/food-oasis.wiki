@@ -6,7 +6,7 @@ Welcome to the Food Oasis team! This guide will help get you up to speed on what
 ## Let's go!
 1. Read the [HackforLA Guide for New Volunteers](https://www.hackforla.org/getting-started).
 2. Read [Introduction to the Project](https://github.com/hackforla/food-oasis/wiki).
-3. Join the #fola Slack channel and introduce yourself.
+3. Join the [#fola](https://app.slack.com/client/T04502KQX/CMER3R1RD) Slack channel and introduce yourself.
 4. Join your respective discipline team Slack channel(s) (e.g. #fola-devs)
 5. Slack our [PMs/Leads](https://www.hackforla.org/projects/food-oasis) with your desired volunteer role, github username, and email address.
 6. PMs/Leads will onboard you using the GitHub onboarding issue for your team:
