@@ -26,7 +26,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Data Validation Volunteers]
 
-[Developer]
+[Developers](https://github.com/hackforla/food-oasis/wiki/Developers)
 
 [Marketing/Content Designer/UX Writer]
 
