@@ -26,15 +26,17 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Data Validation Volunteers]
 
-[Developers](https://github.com/hackforla/food-oasis/wiki/Developers)
+[Developers](https://github.com/hackforla/food-oasis/wiki/Developers) - [FOLA Onboard & Offboarding: Developers](https://github.com/hackforla/food-oasis/issues/1333)
 
-[Marketing/Content Designer/UX Writer]
+[Marketing]
 
-[Product Manager]
+[Content Designer/UX Writer] - [FOLA Onboard & Offboarding: UX Writer](https://github.com/hackforla/food-oasis/issues/1418)
 
-[UI/UX Designer]
+[Product Manager] - [FOLA Onboard & Offboarding: Product](https://github.com/hackforla/food-oasis/issues/1156)
 
-[UX Researcher]
+[UI/UX Designer] - [FOLA Onboard & Offboarding: Design and User Research](https://github.com/hackforla/food-oasis/issues/1246)
+
+[UX Researcher] - [FOLA Onboard & Offboarding: Design and User Research](https://github.com/hackforla/food-oasis/issues/1246)
 
 
 
