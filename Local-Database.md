@@ -70,9 +70,9 @@ Even if you always use this local docker instance for your development database,
 
 ### Running Postgres on your native platform
 
-To install Postgres directly on your native machine, just download and install Postgres by following the instructions [here](https://www.postgresql.org/download/). Specify `pgpass` as the password for the postgres user when prompted. Be sure to choose the options to install any client tools (e.g., pgAdmin and psql), if the installation has such options.
+To install Postgres directly on your native machine, just download and install Postgres by following the instructions [here](https://www.postgresql.org/download/). Specify `pgpass` as the password for the postgres user when prompted. Be sure to choose the options to install any client tools (e.g., pgAdmin and psql), if the installation has such options. If this is the first time you have installed Postgres on your machine, the default port number will be 5432. If you have installed a Postgres previously, the install process will suggest a different port number, which you can accept.
 
-You need to also install the [PostGIS extension](https://postgis.net/install/)
+You need to also install the [PostGIS extension](https://postgis.net/install/). On Windows, this can be installed by running the "Stack Builder" option in the installer, and checking the PostGIS Bundle option when prompted for the "applications you would like to install".
 
 By default, the connection parameters for a database instance installed this way will be:
 
