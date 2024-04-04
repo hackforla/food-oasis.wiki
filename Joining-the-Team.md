@@ -12,6 +12,7 @@ Welcome to the Food Oasis team! This guide will help get you up to speed on what
 6. PMs/Leads will onboard you using the GitHub onboarding issue for your team:
    - Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1QCGQH0G5ZnbcLfWj6YU_wQsxezbQlYQd).
    - Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1--JQ5WTLpQcBkSC5wbvQKFZ3Mw8OoHK9ToyXrymVGnM/edit#gid=0) and inform PM/Lead after you have done so.
+   - [Onboarding and Offboarding Guide](https://github.com/hackforla/food-oasis/wiki/Onboarding-and-Offboarding-Guide)
 7. Review [Team Resources]
 8. Attend [Weekly / Monthly Team Meetings] according to your discipline.
 9. Review [Communication & Style Guidelines](https://docs.google.com/document/d/1lqAxs_KwMLVWXLLCN3s7LSNynRMdLFC1dd-oA2Ziy_4) for the project
@@ -24,23 +25,10 @@ Welcome to the Food Oasis team! This guide will help get you up to speed on what
 Who are you?
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Data Validation Volunteers]
-
-[Developers](https://github.com/hackforla/food-oasis/wiki/Developers) - [FOLA Onboard & Offboarding: Developers](https://github.com/hackforla/food-oasis/issues/1333)
-
-[Marketing]
-
-[Content Designer/UX Writer] - [FOLA Onboard & Offboarding: UX Writer](https://github.com/hackforla/food-oasis/issues/1418)
-
-[Product Manager] - [FOLA Onboard & Offboarding: Product](https://github.com/hackforla/food-oasis/issues/1156)
-
-[UI/UX Designer] - [FOLA Onboard & Offboarding: Design and User Research](https://github.com/hackforla/food-oasis/issues/1246)
-
-[UX Researcher] - [FOLA Onboard & Offboarding: Design and User Research](https://github.com/hackforla/food-oasis/issues/1246)
-
-
-
-
-
-
-
+- [Content Designer/UX Writer] 
+- [Data Validation Volunteers]
+- [Developers](https://github.com/hackforla/food-oasis/wiki/Developers)
+- [Marketing]
+- [Product Manager]
+- [UI/UX Designer]
+- [UX Researcher] 
