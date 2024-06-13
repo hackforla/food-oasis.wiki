@@ -1,3 +1,13 @@
+### Pre-Requisites
+This is a project of the Hack for LA non-profit. To join this project as a developer, you must first complete the first four steps of [Hack for LA Onboarding](https://www.hackforla.org/getting-started).
+
+**We can really only accept developers who have at least junior-level experience with React JS, as we do not have the resources to teach React to new developers.**
+
+Then review the "self test" in this slide deck: [Developer Self Test](https://docs.google.com/presentation/d/1RUQk4mOrv4G1fja_D3GMWMtCyCqsdj64fNPlrIDJhxg/edit#slide=id.g114a9db5138_0_0). If you have performed all the tasks itemized on the first slide, then you should be qualified to join us as a Front-End developer.  If you also have knowledge of the topics on the second slide (except CRON job scheduling), then you are qualified for a Full-Stack position on Food Oasis.
+
+Check the [Available Position Board](https://github.com/hackforla/engineering/projects/2) or contact us on the tdm-calculator Slack channel to see if we are currently in need of volunteers in the appropriate roles.
+
+### Familiarize Yourself with the Food Oasis Application
 If you are not going to do hands-on development, you can simply experiment
 with the test version of the application at <a href="https://devla.foodoasis.net"> https://devla.foodoasis.net</a>.
 
