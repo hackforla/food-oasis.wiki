@@ -1,0 +1,34 @@
+# Archived Parking Lot Project Board: things to think about [2017-2020]
+
+**Founding Food Oasis Team:**
+- How do we support location suggestions by users?
+- Support viewing the site in different languages
+- Consider showing Instagram posts on the home page or news page
+- [Add a geolocate button that moves the “you are here” dot](https://github.com/hackforla/food-oasis/issues/60)
+- [Make it easier to choose a single category, when searching](https://github.com/hackforla/food-oasis/issues/61)
+- [Support filtering by future days/times](https://github.com/hackforla/food-oasis/issues/62)
+- [Add new Resources Search to website](https://github.com/hackforla/food-oasis/issues/63)
+- [Ingest CultivateLA Dataset](https://github.com/hackforla/food-oasis/issues/64)
+- [Search for location by name](https://github.com/hackforla/food-oasis/issues/65)
+- [Have filter open in the side panel on desktop](https://github.com/hackforla/food-oasis/issues/66)
+- [Add a "our features" section](https://github.com/hackforla/food-oasis/issues/67)
+- [Quick search on home page](https://github.com/hackforla/food-oasis/issues/68)
+- [Permanent search box on desktop](https://github.com/hackforla/food-oasis/issues/69)
+- [Turn the resources/organization into a research portal](https://github.com/hackforla/food-oasis/issues/106)
+- [Consider adding Street View images to the list view, map view, and/or detail pages](https://github.com/hackforla/food-oasis/issues/107)
+- [Consider creating a separate map for policy makers](https://github.com/hackforla/food-oasis/issues/108)
+- [Make a printable map](https://github.com/hackforla/food-oasis/issues/110)
+- [Improve "report a problem" form](https://github.com/hackforla/food-oasis/issues/111)
+- [Add a "what we map" section](https://github.com/hackforla/food-oasis/issues/112)
+- [Add a privacy notice and tracking opt-in](https://github.com/hackforla/food-oasis/issues/113)
+- [ Add a “work in progress” notice or terms of use](https://github.com/hackforla/food-oasis/issues/114)
+- [Possibilities for anonymous user suggestions in the future](https://github.com/hackforla/food-oasis/issues/115)
+- [Validate correct opening hours](https://github.com/hackforla/food-oasis/issues/116)
+- [Create versioning for website](https://github.com/hackforla/food-oasis/issues/117)
+- [Make it easier to get directions on the detail page](https://github.com/hackforla/food-oasis/issues/133)
+- [Make it easy to verify a location’s address and coordinates](https://github.com/hackforla/food-oasis/issues/134)
+- [Make home page load faster on small devices](https://github.com/hackforla/food-oasis/issues/135)
+- [Switch Geocoding API from Google to Mapbox](https://github.com/hackforla/food-oasis/issues/136)
+- [Fix phone number format](https://github.com/hackforla/food-oasis/issues/137)
+- [Support complex open dates](https://github.com/hackforla/food-oasis/issues/138)
+- [Consider showing a special message if a user is in a food desert (Halina’s idea)](https://github.com/hackforla/food-oasis/issues/109)
