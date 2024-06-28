@@ -30,5 +30,5 @@ Click the link that applies to you to find a sequence of immediate action steps:
 - [Developers](https://github.com/hackforla/food-oasis/wiki/Developers)
 - [Marketing]
 - [Product Manager]
-- [UI/UX Designer]
+- [UI/UX Designer onboarding checklist](https://github.com/hackforla/food-oasis/issues/1246)
 - [UX Researcher] 
