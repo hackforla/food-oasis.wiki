@@ -15,3 +15,5 @@
 [[Developers]]
 
 [[User Stories]]
+
+[Resources](https://github.com/hackforla/food-oasis/wiki/Project-Management-References-&-Resources)
