@@ -16,4 +16,4 @@
 
 [[User Stories]]
 
-[Resources](https://github.com/hackforla/food-oasis/wiki/Project-Management-References-&-Resources)
+[Project Management References & Resources](https://github.com/hackforla/food-oasis/wiki/Project-Management-References-&-Resources)
