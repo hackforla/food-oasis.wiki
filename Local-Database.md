@@ -5,7 +5,7 @@ then you should work with a _copy_ of the shared development database on your lo
 
 1.  Install Postgres
 
-    - If you develop on an IOS, Linux or Windows Pro edition machine, you can [Install Docker Desktop](https://www.docker.com/get-started) for your machine and run a Postgres docker image.
+    - If you develop on an IOS, Linux or Windows Pro edition machine, you can [Install Docker Desktop](https://www.docker.com/get-started) for your machine and run a Postgres docker image. For Mac users, an alternative is [Postgres.app](https://postgresapp.com/), a straightforward Mac application that comes with [PostGIS](http://postgis.net/) pre-installed.
 
     - Alternatively, on any machine, you can install postgres on your native O/S as described in the Running Postgres on Your Native Platform section below.
 
