@@ -3,6 +3,7 @@ If you want to embed Food Oasis in your own web site, you may do so by including
 ```
 <iframe
       src="https://la.foodoasis.net/widget"
+      allow="geolocation"
       width="100%"
       height="100%"
       style="margin: 0; border: 2px solid #336699; box-sizing: border-box"
@@ -21,6 +22,7 @@ For example, the follow HTML page will display a minimal page with Food Oasis em
     <div style="height: 80vh">
       <iframe
         src="https://la.foodoasis.net/widget"
+        allow="geolocation"
         width="100%"
         height="100%"
         style="margin: 0; border: 2px solid #336699; box-sizing: border-box"
