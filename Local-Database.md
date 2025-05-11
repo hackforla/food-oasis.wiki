@@ -165,3 +165,6 @@ See [[Database-Migrations]] for instructions on how to work with migrations.
 When you submit your PR, the migration file will be included in your PR and get saved to the develop branch in the repo. The developer who merges to the develop branch should then be able to run migrations against the shared development database to apply your changes as part of the merge.
 
 If for any reason, you corrupt your local database, you can simply drop the foodoasisdb database from your Local Database Server, re-create it empty and run migrations again to start over.
+
+## Resources
+- Link to download a helpful database table visualization tool => [TablePlus](https://tableplus.com/download/)
