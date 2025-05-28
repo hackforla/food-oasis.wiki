@@ -12,7 +12,7 @@ Transit Layer Resources
 - [Gather data sets: Bus Routes: Los Angeles County](https://github.com/hackforla/fola-geog-482-582/issues/4)
 - [Prework: Edwin Arguello](https://github.com/hackforla/fola-geog-482-582/issues/14)
 
-#### Folders
+### Folders
 
 - FOLA Shared Google Drive Folder: [GEOG 482/582 - 2025- Q2, Project Work](https://drive.google.com/drive/folders/1McC5scDudg9gQhsrPS66JElFf8PXY9Lj)
 
