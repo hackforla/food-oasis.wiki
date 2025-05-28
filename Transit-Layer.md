@@ -12,6 +12,9 @@ Transit Layer Resources
    - [Bus Stop Benches Data](https://geohub.lacity.org/maps/0f77c86999a440178f2be3650d00f7f6)
 - Spreadsheet:[LA_County_Transit_Agencies](https://docs.google.com/spreadsheets/d/1twlD3QlFudShJcExoxiIuGESnbTl8IDiRAcyOy5foqY/edit?gid=1715243814#gid=1715243814)
 
+### Resources Created By Edwin
+
+- [Steps_For_Mapping_County_routes](https://docs.google.com/document/d/1vGS14NRqdGmaplih4nqE2XyyB5FIFmeAXTm0VG3jmL4/edit?usp=drive_link)
 ---
 
 ### Edwin's Issues
