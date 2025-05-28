@@ -6,15 +6,11 @@ Transit Layer Resources
 
 - FOLA Shared Google Drive Folder: [GEOG 482/582 - 2025- Q2, Project Work](https://drive.google.com/drive/folders/1McC5scDudg9gQhsrPS66JElFf8PXY9Lj)
 
-### Spreadsheets
-
-- [LA_County_Transit_Agencies](https://docs.google.com/spreadsheets/d/1twlD3QlFudShJcExoxiIuGESnbTl8IDiRAcyOy5foqY/edit?gid=1715243814#gid=1715243814)
-
-
 ### Data Sources
 - https://gis.data.ca.gov/
    - [California Transit Routes](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/explore?location=33.907397%2C-117.189418%2C10.00)
    - [Bus Stop Benches Data](https://geohub.lacity.org/maps/0f77c86999a440178f2be3650d00f7f6)
+- Spreadsheet:[LA_County_Transit_Agencies](https://docs.google.com/spreadsheets/d/1twlD3QlFudShJcExoxiIuGESnbTl8IDiRAcyOy5foqY/edit?gid=1715243814#gid=1715243814)
 
 ---
 
