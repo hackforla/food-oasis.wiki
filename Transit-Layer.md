@@ -15,6 +15,10 @@ Transit Layer Resources
 ### Resources Created By Edwin
 
 - [Steps_For_Mapping_County_routes](https://docs.google.com/document/d/1vGS14NRqdGmaplih4nqE2XyyB5FIFmeAXTm0VG3jmL4/edit?usp=drive_link)
+- [California_Transit_Routes_With_County.csv](https://drive.google.com/file/d/1dSpi6qQ-6Yi8RgpE6JmzSkNZ2ZR8ln47/view?usp=drive_link)
+- [Bus_routes&stops.ppkx](https://drive.google.com/file/d/1QQHGGFQhpdW8csda8BSpqzEwuwq07ub4/view?usp=drive_link)
+
+
 ---
 
 ### Edwin's Issues
