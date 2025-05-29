@@ -29,7 +29,7 @@ As part of our community partnership, Hack for LA's Food Oasis project partnered
 - Forms
   - [Sign Up Form - Edit](https://docs.google.com/forms/d/130Rl9OwbiDys_Agm9TQEVuiEG3W9yRsRo85sMDJWkl8/edit)
   - [Sign Up Form - Responses](https://docs.google.com/spreadsheets/d/17gb4R0d8K-0faaVlmUJLcswfUXDlXH1nOYv1uFGaZSQ/edit)
-- Issues
+- Issues Assigned to Student
    - [Create Jupyter Notebook and write Python scripts](https://github.com/hackforla/fola-geog-482-582/issues/22)
    - [Review data set for California Transit Routes](https://github.com/hackforla/fola-geog-482-582/issues/19)
    - [Gather data sets: Bus Routes: Los Angeles County](https://github.com/hackforla/fola-geog-482-582/issues/4)
