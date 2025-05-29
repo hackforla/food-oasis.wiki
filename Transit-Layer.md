@@ -20,7 +20,7 @@ As part of our community partnership, Hack for LA's Food Oasis project partnered
 - [Project Overview](https://docs.google.com/document/d/1Th2drRzoLRr9oxQb3cBA02yOiTnoZizFlPlJ7RqcZT8/preview?tab=t.0)
 - [Class information](http://catalog.csulb.edu/preview_program.php?catoid=11&poid=5875&hl=%22GEOG+582%22&returnto=search)
 
-#### Resources Created
+#### Resources
 - Folders
   - FOLA Shared Google Drive Folder: [GEOG 482/582 - 2025- Q2, Project Work](https://drive.google.com/drive/folders/1McC5scDudg9gQhsrPS66JElFf8PXY9Lj)
 - Repo
