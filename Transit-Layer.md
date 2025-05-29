@@ -19,7 +19,11 @@
 
 ---
 
-### Edwin's Issues
+## FOLA & GEOG 482/582 Project
+
+As part of our community partnership, Hack for LA's Food Oasis project partnered with CSULB’s GEOG 482/582 course. Read more about it in the [Overview](https://docs.google.com/document/d/1Th2drRzoLRr9oxQb3cBA02yOiTnoZizFlPlJ7RqcZT8/preview?tab=t.0). 
+
+During the course of this partnership, the following issues were created and worked on by the volunteer
 
 #### Open
 
