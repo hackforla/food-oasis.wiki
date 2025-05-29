@@ -23,9 +23,11 @@
 
 As part of our community partnership, Hack for LA's Food Oasis project partnered with CSULB’s GEOG 482/582 course. Read more about it in the [Overview](https://docs.google.com/document/d/1Th2drRzoLRr9oxQb3cBA02yOiTnoZizFlPlJ7RqcZT8/preview?tab=t.0). 
 
-During the course of this partnership, the following issues were created and worked on by the volunteer
+#### Resources Created
 
-- [Create Jupyter Notebook and write Python scripts](https://github.com/hackforla/fola-geog-482-582/issues/22)
-- [Review data set for California Transit Routes](https://github.com/hackforla/fola-geog-482-582/issues/19)
-- [Gather data sets: Bus Routes: Los Angeles County](https://github.com/hackforla/fola-geog-482-582/issues/4)
-- [Prework: Edwin Arguello](https://github.com/hackforla/fola-geog-482-582/issues/14)
+- [Repo](https://github.com/hackforla/fola-geog-482-582)
+- Issues
+   - [Create Jupyter Notebook and write Python scripts](https://github.com/hackforla/fola-geog-482-582/issues/22)
+   - [Review data set for California Transit Routes](https://github.com/hackforla/fola-geog-482-582/issues/19)
+   - [Gather data sets: Bus Routes: Los Angeles County](https://github.com/hackforla/fola-geog-482-582/issues/4)
+   - [Prework: Edwin Arguello](https://github.com/hackforla/fola-geog-482-582/issues/14)
