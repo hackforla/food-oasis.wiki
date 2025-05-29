@@ -1,9 +1,5 @@
 ## Transit Layer Resources
 
-### Folders
-
-- FOLA Shared Google Drive Folder: [GEOG 482/582 - 2025- Q2, Project Work](https://drive.google.com/drive/folders/1McC5scDudg9gQhsrPS66JElFf8PXY9Lj)
-
 ### Data Sources
 - https://gis.data.ca.gov/
    - [California Transit Routes](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/explore?location=33.907397%2C-117.189418%2C10.00)
@@ -21,11 +17,18 @@
 
 ### FOLA & GEOG 482/582 Project
 
-As part of our community partnership, Hack for LA's Food Oasis project partnered with CSULB’s GEOG 482/582 course. Read more about it in the [Overview](https://docs.google.com/document/d/1Th2drRzoLRr9oxQb3cBA02yOiTnoZizFlPlJ7RqcZT8/preview?tab=t.0). 
+As part of our community partnership, Hack for LA's Food Oasis project partnered with CSULB’s GEOG 482/582 course. Read more about it:
+- [Project Overview](https://docs.google.com/document/d/1Th2drRzoLRr9oxQb3cBA02yOiTnoZizFlPlJ7RqcZT8/preview?tab=t.0)
+- [Class information](http://catalog.csulb.edu/preview_program.php?catoid=11&poid=5875&hl=%22GEOG+582%22&returnto=search)
 
 #### Resources Created
-
-- [Repo](https://github.com/hackforla/fola-geog-482-582)
+- Folders
+  - FOLA Shared Google Drive Folder: [GEOG 482/582 - 2025- Q2, Project Work](https://drive.google.com/drive/folders/1McC5scDudg9gQhsrPS66JElFf8PXY9Lj)
+- Repo
+  - [fola-geog-482-582](https://github.com/hackforla/fola-geog-482-582)
+- Forms
+  - [Sign Up Form - Edit](https://docs.google.com/forms/d/130Rl9OwbiDys_Agm9TQEVuiEG3W9yRsRo85sMDJWkl8/edit)
+  - [Sign Up Form - Responses](https://docs.google.com/spreadsheets/d/17gb4R0d8K-0faaVlmUJLcswfUXDlXH1nOYv1uFGaZSQ/edit)
 - Issues
    - [Create Jupyter Notebook and write Python scripts](https://github.com/hackforla/fola-geog-482-582/issues/22)
    - [Review data set for California Transit Routes](https://github.com/hackforla/fola-geog-482-582/issues/19)
