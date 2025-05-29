@@ -6,12 +6,6 @@
    - [Bus Stop Benches Data](https://geohub.lacity.org/maps/0f77c86999a440178f2be3650d00f7f6)
 - Spreadsheet:[LA_County_Transit_Agencies](https://docs.google.com/spreadsheets/d/1twlD3QlFudShJcExoxiIuGESnbTl8IDiRAcyOy5foqY/edit?gid=1715243814#gid=1715243814)
 
-### Created By Edwin
-
-- [Steps_For_Mapping_County_routes](https://docs.google.com/document/d/1vGS14NRqdGmaplih4nqE2XyyB5FIFmeAXTm0VG3jmL4/edit?usp=drive_link)
-- [California_Transit_Routes_With_County.csv](https://drive.google.com/file/d/1dSpi6qQ-6Yi8RgpE6JmzSkNZ2ZR8ln47/view?usp=drive_link)
-- [Bus_routes&stops.ppkx](https://drive.google.com/file/d/1QQHGGFQhpdW8csda8BSpqzEwuwq07ub4/view?usp=drive_link)
-
 
 ---
 
@@ -34,3 +28,8 @@ As part of our community partnership, Hack for LA's Food Oasis project partnered
    - [Review data set for California Transit Routes](https://github.com/hackforla/fola-geog-482-582/issues/19)
    - [Gather data sets: Bus Routes: Los Angeles County](https://github.com/hackforla/fola-geog-482-582/issues/4)
    - [Prework: Edwin Arguello](https://github.com/hackforla/fola-geog-482-582/issues/14)
+
+- Created By Student
+   - [Steps_For_Mapping_County_routes](https://docs.google.com/document/d/1vGS14NRqdGmaplih4nqE2XyyB5FIFmeAXTm0VG3jmL4/edit?usp=drive_link)
+   - [California_Transit_Routes_With_County.csv](https://drive.google.com/file/d/1dSpi6qQ-6Yi8RgpE6JmzSkNZ2ZR8ln47/view?usp=drive_link)
+   - [Bus_routes&stops.ppkx](https://drive.google.com/file/d/1QQHGGFQhpdW8csda8BSpqzEwuwq07ub4/view?usp=drive_link)
