@@ -12,6 +12,7 @@
 #### Scripts
 
 ---
+### Previous
 The following is information about FOLA's partnership with CSULB, between 2025-04-04 and 2025-05-19, and the resources that were created during this partnership 
 
 ### FOLA & GEOG 482/582 Project
