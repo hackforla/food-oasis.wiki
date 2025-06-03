@@ -7,7 +7,7 @@
 #### Data Sources
 - https://gis.data.ca.gov/
    - [California Transit Routes API explorer](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/api)
-   - [California Transit Routes](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/explore?location=33.907397%2C-117.189418%2C10.00)
+   - [California Transit Routes](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/explore?location=33.907397%2C-117.189418%2C10.00) - data portal which downloads the following file formats:
      <details><summary>CSV</summary>
 
      The way the CSV works is that it has "shape_id" s associated with Transit agencies.  For example
