@@ -63,6 +63,8 @@ As part of our community partnership, Hack for LA's Food Oasis project partnered
    - [Steps_For_Mapping_County_routes](https://docs.google.com/document/d/1vGS14NRqdGmaplih4nqE2XyyB5FIFmeAXTm0VG3jmL4/edit?usp=drive_link)
    - [California_Transit_Routes_With_County.csv](https://drive.google.com/file/d/1dSpi6qQ-6Yi8RgpE6JmzSkNZ2ZR8ln47/view?usp=drive_link)
    - [Bus_routes&stops.ppkx](https://drive.google.com/file/d/1QQHGGFQhpdW8csda8BSpqzEwuwq07ub4/view?usp=drive_link)
+   - Google Colab File: [Data Cleaning Script](https://colab.research.google.com/drive/1hvQMZHdT9YkciPLvxT5f_HRbIOhO7cvv)
+This script downloads two Google Sheets as CSVs — one with LA County transit agencies and cities, and one with transit routes. It checks each route’s agency name to see if it matches a known agency or city from the LA County list. If it matches, it labels the route as "Los Angeles" in a new County column; otherwise, it labels it "Unknown". Finally, it saves the updated routes to a new CSV file.
 
 - Tutorials/Help
    - [Intro to Data Analysis With Python - Jupyter Notebooks](https://github.com/hackforla/data-science/wiki/Intro-to-Data-Analysis-With-Python#jupyter-notebooks)
