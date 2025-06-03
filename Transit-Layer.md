@@ -16,7 +16,11 @@
      -- | -- | -- | -- | -- | -- | -- | -- | -- | --
      245 | recPnGkwdpnr8jmHB | Los Angeles County Metropolitan Transportation Authority | 108-13183 | 3 | MARINA DEL REY - PICO RIVERA VIA SLAUSON AV | 1080450_JUNE24 | 3 | aHR0cHM6Ly9naXRsYWIuY29tL0xBQ01UQS9ndGZzX2J1cy9yYXcvbWFzdGVyL2d0ZnNfYnVzLnppcA== | 0.261591
      </details>
-
+     
+     - Shape File
+     - GeoJSON
+     - KML
+     - File Geodatabase
    - [Bus Stop Benches Data](https://geohub.lacity.org/maps/0f77c86999a440178f2be3650d00f7f6)
 - Spreadsheet: [LA_County_Transit_Agencies](https://docs.google.com/spreadsheets/d/1twlD3QlFudShJcExoxiIuGESnbTl8IDiRAcyOy5foqY/edit?gid=1715243814#gid=1715243814)
 
