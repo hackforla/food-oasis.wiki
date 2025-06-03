@@ -8,6 +8,15 @@
 - https://gis.data.ca.gov/
    - [California Transit Routes API explorer](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/api)
    - [California Transit Routes](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/explore?location=33.907397%2C-117.189418%2C10.00)
+     <details><summary>CSV</summary>
+
+     The way the CSV works is that it has "shape_id" s associated with Transit agencies.  For example
+
+     OBJECTID | org_id | agency | route_id | route_type | route_name | shape_id | n_trips | base64_url | Shape_Length
+     -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+     245 | recPnGkwdpnr8jmHB | Los Angeles County Metropolitan Transportation Authority | 108-13183 | 3 | MARINA DEL REY - PICO RIVERA VIA SLAUSON AV | 1080450_JUNE24 | 3 | aHR0cHM6Ly9naXRsYWIuY29tL0xBQ01UQS9ndGZzX2J1cy9yYXcvbWFzdGVyL2d0ZnNfYnVzLnppcA== | 0.261591
+     </details>
+
    - [Bus Stop Benches Data](https://geohub.lacity.org/maps/0f77c86999a440178f2be3650d00f7f6)
 - Spreadsheet: [LA_County_Transit_Agencies](https://docs.google.com/spreadsheets/d/1twlD3QlFudShJcExoxiIuGESnbTl8IDiRAcyOy5foqY/edit?gid=1715243814#gid=1715243814)
 
