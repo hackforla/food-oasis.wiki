@@ -7,15 +7,21 @@
 #### Data Sources
 - https://gis.data.ca.gov/
    - [California Transit Routes API explorer](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/api)
-   - [California Transit Routes](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/explore?location=33.907397%2C-117.189418%2C10.00) - data portal which downloads the following file formats:
-     <details><summary>CSV</summary>
+   - [California Transit Routes](https://gis.data.ca.gov/datasets/dd7cb74665a14859a59b8c31d3bc5a3e_0/explore?location=33.907397%2C-117.189418%2C10.00) - this dataset requires cleaning before use (see cleaning list). 
+     - Cleaning List
+       - for lines that don't have transit agencies (something we noticed when we looked at csv), we will need to properly associate them with their transit agency
+       - When lines are not properly showing on the map (see [Steps_For_Mapping_County_routes](https://docs.google.com/document/d/1vGS14NRqdGmaplih4nqE2XyyB5FIFmeAXTm0VG3jmL4)) documentation, figure out how we will fix
+       - Removing data for lines that do not intersect with LA County to reduce the size of data set
+       - identify which transit agencies that appear in [LA_County_Transit_Agencies](https://docs.google.com/spreadsheets/d/1twlD3QlFudShJcExoxiIuGESnbTl8IDiRAcyOy5foqY/edit?gid=1715243814#gid=1715243814) are not in the California state data (e.g., Compton Renaissance transit)
+     - It contains the following file formats:
+       <details><summary>CSV</summary>
 
-     The way the CSV works is that it has "shape_id" s associated with Transit agencies.  For example
+       The way the CSV works is that it has "shape_id" s associated with Transit agencies.  For example
 
-     OBJECTID | org_id | agency | route_id | route_type | route_name | shape_id | n_trips | base64_url | Shape_Length
-     -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-     245 | recPnGkwdpnr8jmHB | Los Angeles County Metropolitan Transportation Authority | 108-13183 | 3 | MARINA DEL REY - PICO RIVERA VIA SLAUSON AV | 1080450_JUNE24 | 3 | aHR0cHM6Ly9naXRsYWIuY29tL0xBQ01UQS9ndGZzX2J1cy9yYXcvbWFzdGVyL2d0ZnNfYnVzLnppcA== | 0.261591
-     </details>
+       OBJECTID | org_id | agency | route_id | route_type | route_name | shape_id | n_trips | base64_url | Shape_Length
+       -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+       245 | recPnGkwdpnr8jmHB | Los Angeles County Metropolitan Transportation Authority | 108-13183 | 3 | MARINA DEL REY - PICO RIVERA VIA SLAUSON AV | 1080450_JUNE24 | 3 | aHR0cHM6Ly9naXRsYWIuY29tL0xBQ01UQS9ndGZzX2J1cy9yYXcvbWFzdGVyL2d0ZnNfYnVzLnppcA== | 0.261591
+       </details>
      
      - Shape File
      - GeoJSON
