@@ -48,14 +48,14 @@ If you append a neighborhood council query string parameter to the URL, the map 
 ```
 https://la.foodoasis.net/widget?neighborhood_id=78
 ```
-Will outline the South Central LA neighborhood. There used to be a published open data set containing the neighborhood council data at [Neighborhood Councils Data Set](https://data.lacity.org/City-Infrastructure-Service-Requests/Neighborhood-Councils-Certified-/fu65-dz2f), from which we gathered the attributes, including boundaries of the neighborhood councils.  
+Will outline the South Central LA neighborhood. There used to be a published open data set containing the neighborhood council data at [Neighborhood Councils Data Set](https://data.lacity.org/City-Infrastructure-Service-Requests/Neighborhood-Councils-Certified-/fu65-dz2f) (link is now broken), from which we gathered the attributes, including boundaries of the neighborhood councils.  
 
  For example, our test page for the widget looks like this:
 
 ![image](https://user-images.githubusercontent.com/9939032/169425031-4207be0a-e065-43a9-bb0d-0dfd63d087c0.png)
 where the dashed region shows the South Central Neighborhood boundary.
 
-There is a new [LA City geohud URL](https://geohub.lacity.org/datasets/neighborhood-council-boundaries-2018/explore)that publishes the neighborhood council information, but unfortunately, it does not use exactly the same names or IDs as the site we imported previously.
+There is a new [LA City geohub URL ](https://geohub.lacity.org/datasets/neighborhood-council-boundaries-2018/explore) that publishes the neighborhood council information, but unfortunately, it does not use exactly the same names or IDs as the site we imported previously.
 
 https://geohub.lacity.org/datasets/neighborhood-council-boundaries-2018/explore
 
