@@ -9,9 +9,10 @@
 - Spreadsheet:[LA_County_Transit_Agencies](https://docs.google.com/spreadsheets/d/1twlD3QlFudShJcExoxiIuGESnbTl8IDiRAcyOy5foqY/edit?gid=1715243814#gid=1715243814)
 
 #### Data
+- [REPLACE with any data uploaded to the repo]
 
 #### Scripts
-
+- [REPLACE with any scripts used]
 ---
 ### History
 The following is information about FOLA's partnership with CSULB, between 2025-04-04 and 2025-05-19, and the resources that were created during this partnership 
