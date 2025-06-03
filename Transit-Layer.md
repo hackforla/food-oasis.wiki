@@ -16,7 +16,7 @@
      - It contains the following file formats:
        <details><summary>CSV</summary>
 
-       The way the CSV works is that it has "shape_id" s associated with Transit agencies.  For example
+       Downloaded CSV file into [California_Transit_Routes_With_County](https://docs.google.com/spreadsheets/d/1CFDxoItRpPe1m4Jml52W5a29_B3ckmXjSa9H3qSg_YI/edit?gid=2043631993#gid=2043631993) on 2025-05-06 (added column L: Manually added Counties). The way the CSV works is that it has "shape_id" s associated with Transit agencies.  For example
 
        OBJECTID | org_id | agency | route_id | route_type | route_name | shape_id | n_trips | base64_url | Shape_Length
        -- | -- | -- | -- | -- | -- | -- | -- | -- | --
