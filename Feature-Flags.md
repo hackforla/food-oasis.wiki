@@ -1,4 +1,38 @@
+# Feature flags
 Implementing feature flags is a way to deploy a piece of code in production while restricting access to only a subset of users. <sup>(1)</sup>
+
+## Create a feature flag
+To create and enable a feature flag:
+
+1. Within Admin menu, select Feature Flags
+2. Click on ADD NEW FEATURE button on the top right
+3. In Add a new feature forum, enter a feature name in camel-case. 
+4. Submit
+5. Feature by default is not globally enabled. 
+
+## Add a user to a feature 
+1. At Feature Flag page, click on a feature to expand the table row. 
+2. Click on add user icon on the right
+3. Fill in user registered email in Add a suer to <Current Feature Name> table
+4. Submit. 
+
+## Remove users from a user list
+
+## Enables the feature for all users.
+
+
+Add feature flag [Strategies](https://docs.gitlab.com/operations/feature_flags/#feature-flag-strategies) to define how the flag should be applied. For each strategy, include the Type (defaults to [All users](https://docs.gitlab.com/operations/feature_flags/#all-users)) and Environments (defaults to all environments).
+Select Create feature flag.
+To change these settings, select Edit (  ) next to any feature flag in the list.
+
+On the left sidebar, select Search or go to and find your project.
+Select Deploy > Feature flags.
+Select New feature flag.
+Enter a name that starts with a letter and contains only lowercase letters, digits, underscores (_), or dashes (-), and does not end with a dash (-) or underscore (_).
+Optional. Enter a description (255 characters maximum).
+Add feature flag [Strategies](https://docs.gitlab.com/operations/feature_flags/#feature-flag-strategies) to define how the flag should be applied. For each strategy, include the Type (defaults to [All users](https://docs.gitlab.com/operations/feature_flags/#all-users)) and Environments (defaults to all environments).
+Select Create feature flag.
+To change these settings, select Edit (  ) next to any feature flag in the list.
 
 Next few points are a discussion on how this was implemented in our project to selectively remove the "Search this area" button:
 
