@@ -57,7 +57,7 @@ where the dashed region shows the South Central Neighborhood boundary.
 
 There is a new [LA City geohub URL ](https://geohub.lacity.org/datasets/neighborhood-council-boundaries-2018/explore) that publishes the neighborhood council information, but unfortunately, it does not use exactly the same names or IDs as the site we imported previously.
 
-Here is a list of the neighborhood councils with their neighborhood ids that Food Oasis uses:
+Here is a list of the neighborhood councils with their neighborhood ids that Food Oasis uses. At this time (7/2/2025), you should use the nc_id value as the neighborhoodId query string parameter, but this should be changed soon, such that the neghborhoodId in the query string matches the neighborhoodId in the following table;
 
 | neighborhoodId | nc_id | name | website | empower_link |
 | --- | --- | --- | --- | --- |
