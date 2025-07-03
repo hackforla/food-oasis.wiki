@@ -59,105 +59,104 @@ There is a new [LA City geohub URL ](https://geohub.lacity.org/datasets/neighbor
 
 Here is a list of the neighborhood councils with their neighborhood ids that Food Oasis uses:
 
-|	Neighborhood_ID	|	Name	|
-|	---	|	---	|
-|	6	|	ARLETA NC	|
-|	42	|	ARROYO SECO NC	|
-|	37	|	ATWATER VILLAGE NC	|
-|	64	|	BEL AIR-BEVERLY CREST NC	|
-|	50	|	BOYLE HEIGHTS NC	|
-|	13	|	CANOGA PARK NC	|
-|	110	|	CENTRAL ALAMEDA NC	|
-|	32	|	CENTRAL HOLLYWOOD NC	|
-|	95	|	CENTRAL SAN PEDRO NC	|
-|	99	|	CHATSWORTH NC	|
-|	96	|	COASTAL SAN PEDRO NC	|
-|	86	|	COMMUNITY AND NEIGHBORS FOR NINTH DISTRICT UNITY (CANNDU)	|
-|	70	|	DEL REY NC	|
-|	52	|	DOWNTOWN LOS ANGELES	|
-|	40	|	EAGLE ROCK NC	|
-|	34	|	EAST HOLLYWOOD NC	|
-|	44	|	ECHO PARK NC	|
-|	43	|	ELYSIAN VALLEY RIVERSIDE NC	|
-|	81	|	EMPOWERMENT CONGRESS CENTRAL AREA NDC	|
-|	77	|	EMPOWERMENT CONGRESS NORTH AREA NDC	|
-|	87	|	EMPOWERMENT CONGRESS SOUTHEAST AREA NDC	|
-|	84	|	EMPOWERMENT CONGRESS SOUTHWEST AREA NDC	|
-|	79	|	EMPOWERMENT CONGRESS WEST AREA NDC	|
-|	18	|	ENCINO NC	|
-|	9	|	FOOTHILL TRAILS DISTRICT NC	|
-|	39	|	GLASSELL PARK NC	|
-|	4	|	GRANADA HILLS NORTH NC	|
-|	118	|	GRANADA HILLS SOUTH NC	|
-|	102	|	GREATER CYPRESS PARK NC	|
-|	28	|	GREATER TOLUCA LAKE NC	|
-|	21	|	GREATER VALLEY GLEN COUNCIL	|
-|	119	|	GREATER WILSHIRE NC	|
-|	92	|	HARBOR CITY NC	|
-|	90	|	HARBOR GATEWAY NORTH NC	|
-|	91	|	HARBOR GATEWAY SOUTH NC	|
-|	126	|	HERMON NC	|
-|	46	|	HISTORIC CULTURAL NC	|
-|	128	|	HISTORIC CULTURAL NORTH NC	|
-|	41	|	HISTORIC HIGHLAND PARK NC	|
-|	29	|	HOLLYWOOD HILLS WEST NC	|
-|	33	|	HOLLYWOOD STUDIO DISTRICT NC	|
-|	30	|	HOLLYWOOD UNITED NC	|
-|	48	|	LA-32 NC	|
-|	19	|	LAKE BALBOA NC	|
-|	47	|	LINCOLN HEIGHTS NC	|
-|	36	|	LOS FELIZ NC	|
-|	54	|	MACARTHUR PARK NC	|
-|	67	|	MAR VISTA CC	|
-|	73	|	MID CITY NC	|
-|	58	|	MID CITY WEST CC	|
-|	101	|	MISSION HILLS NC	|
-|	25	|	NC VALLEY VILLAGE	|
-|	71	|	NC WESTCHESTER/PLAYA	|
-|	24	|	NOHO NC	|
-|	22	|	NOHO WEST NC	|
-|	112	|	NORTH HILLS EAST	|
-|	111	|	NORTH HILLS WEST NC	|
-|	23	|	NORTH HOLLYWOOD NORTHEAST NC	|
-|	120	|	NORTHRIDGE EAST	|
-|	124	|	NORTHRIDGE SOUTH NC	|
-|	113	|	NORTHRIDGE WEST	|
-|	94	|	NORTHWEST SAN PEDRO NC	|
-|	127	|	NORTH WESTWOOD NC	|
-|	104	|	OLYMPIC PARK NC	|
-|	7	|	PACOIMA NC	|
-|	115	|	PALMS NC	|
-|	100	|	PANORAMA CITY NC	|
-|	80	|	PARK MESA HEIGHTS CC	|
-|	60	|	P.I.C.O. NC	|
-|	76	|	PICO UNION NC	|
-|	114	|	PORTER RANCH NC	|
-|	53	|	RAMPART VILLAGE NC	|
-|	15	|	RESEDA NC	|
-|	26	|	SHERMAN OAKS NC	|
-|	38	|	SILVER LAKE NC	|
-|	78	|	SOUTH CENTRAL NC	|
-|	61	|	SOUTH ROBERTSON NC	|
-|	27	|	STUDIO CITY NC	|
-|	10	|	SUNLAND-TUJUNGA NC	|
-|	8	|	SUN VALLEY AREA NC	|
-|	5	|	SYLMAR NC	|
-|	17	|	TARZANA NC	|
-|	74	|	UNITED NEIGHBORHOODS OF THE HISTORIC ARLINGTON HEIGHTS, WEST ADAMS, AND JEFFERSON PARK COMMUNITY	|
-|	20	|	VAN NUYS NC	|
-|	68	|	VENICE NC	|
-|	109	|	VOICES OF 90037	|
-|	88	|	WATTS NC	|
-|	75	|	WEST ADAMS NC	|
-|	11	|	WEST HILLS NC	|
-|	97	|	WESTLAKE NORTH NC	|
-|	121	|	WESTLAKE SOUTH NC	|
-|	66	|	WEST LOS ANGELES NC	|
-|	62	|	WESTSIDE NC	|
-|	63	|	WESTWOOD NC	|
-|	93	|	WILMINGTON NC	|
-|	55	|	WILSHIRE CENTER - KOREATOWN NC	|
-|	14	|	WINNETKA NC	|
-|	16	|	WOODLAND HILLS-WARNER CENTER NC	|
-|	125	|	ZAPATA KING NC	|
-
+| neighborhoodId | nc_id | name | website | empower_link |
+| --- | --- | --- | --- | --- |
+| 39 | 6 | ARLETA NC | http://www.arletanc.org/ | http://empowerla.org/ANC |
+|88 | 42 | ARROYO SECO NC | http://www.asnc.us/ | http://empowerla.org/ASNC |
+|40 | 37 | ATWATER VILLAGE NC | http://www.atwatervillage.org/ | http://empowerla.org/AVNC |
+|77 | 64 | BEL AIR-BEVERLY CREST NC | http://babcnc.org/ | http://empowerla.org/BABCNC |
+|36 | 50 | BOYLE HEIGHTS NC | http://bhnc.net/ | http://empowerla.org/BHNC |
+|35 | 13 | CANOGA PARK NC | http://www.canogaparknc.org/ | http://empowerla.org/CPNC |
+|49 | 110 | CENTRAL ALAMEDA NC | https://centralalameda.com/ | https://empowerla.org/canc/ |
+|32 | 32 | CENTRAL HOLLYWOOD NC | http://www.chnc.org/ | http://empowerla.org/CHNC |
+|34 | 95 | CENTRAL SAN PEDRO NC | http://centralsanpedro.org/ | http://empowerla.org/CENTRALSPNC |
+|41 | 99 | CHATSWORTH NC | http://chatsworthcouncil.org/ | http://empowerla.org/CNC |
+|31 | 96 | COASTAL SAN PEDRO NC | http://www.cspnc.org/ | http://empowerla.org/CSPNC |
+|44 | 86 | COMMUNITY AND NEIGHBORS FOR NINTH DISTRICT UNITY (CANNDU) | http://www.canndunc.org/ | http://empowerla.org/CANNDU |
+|81 | 70 | DEL REY NC | http://delreync.org/ | http://empowerla.org/DRNC |
+|72 | 52 | DOWNTOWN LOS ANGELES | http://dlanc.com/ | http://empowerla.org/DLANC |
+|58 | 40 | EAGLE ROCK NC | http://www.eaglerockcouncil.org/ | http://empowerla.org/ERNC |
+|56 | 34 | EAST HOLLYWOOD NC | http://easthollywood.net/ | http://empowerla.org/EHNC |
+|100 | 44 | ECHO PARK NC | http://gepenc.org/ | http://empowerla.org/GEPENC |
+|22 | 43 | ELYSIAN VALLEY RIVERSIDE NC | NULL | http://empowerla.org/EVRNC |
+|33 | 81 | EMPOWERMENT CONGRESS CENTRAL AREA NDC | https://www.eccandc.org/ | https://empowerla.org/eccandc/ |
+|30 | 77 | EMPOWERMENT CONGRESS NORTH AREA NDC | http://www.nandc.org/ | http://empowerla.org/ECNANDC |
+|43 | 87 | EMPOWERMENT CONGRESS SOUTHEAST AREA NDC | NULL | https://empowerla.org/ecseandc/ |
+|20 | 84 | EMPOWERMENT CONGRESS SOUTHWEST AREA NDC | http://southwestnc.org/ | http://empowerla.org/ECSWANDC |
+|52 | 79 | EMPOWERMENT CONGRESS WEST AREA NDC | http://www.ecwandc.org/ | http://empowerla.org/ECWANDC |
+|60 | 18 | ENCINO NC | http://www.encinonc.org/ | http://empowerla.org/ENC |
+|9 | 9 | FOOTHILL TRAILS DISTRICT NC | http://www.ftdnc.org/ | http://empowerla.org/FTDNC |
+|54 | 39 | GLASSELL PARK NC | http://glassellparknc.org/ | http://empowerla.org/GPNC |
+|74 | 4 | GRANADA HILLS NORTH NC | http://ghnnc.org/ | http://empowerla.org/GHNNC |
+|75 | 118 | GRANADA HILLS SOUTH NC | http://ghsnc.org/ | http://empowerla.org/GHSNC |
+|90 | 102 | GREATER CYPRESS PARK NC | https://www.cypressparknc.com/ | https://empowerla.org/gcpnc/ |
+|5 | 28 | GREATER TOLUCA LAKE NC | http://www.gtlnc.org/ | http://empowerla.org/GTLNC |
+|67 | 21 | GREATER VALLEY GLEN COUNCIL | http://greatervalleyglencouncil.org/ | http://empowerla.org/GVGC |
+|82 | 119 | GREATER WILSHIRE NC | http://www.greaterwilshire.org/ | http://empowerla.org/GWNC |
+|28 | 92 | HARBOR CITY NC | http://www.harborcitync.com/index.html | http://empowerla.org/HARBORCITYNC |
+|51 | 90 | HARBOR GATEWAY NORTH NC | http://www.harborgatewaynorth.org/ | http://empowerla.org/HGNNC |
+|53 | 91 | HARBOR GATEWAY SOUTH NC | http://www.harborgatewaysouth.org/ | http://empowerla.org/HGSNC |
+|102 | 126 | HERMON NC | https:/www./hermonnc.org/ | http://empowerla.org/hnc/ |
+|103 | 46 | HISTORIC CULTURAL NC | http://www.hcncla.org/ | http://empowerla.org/HCNC |
+|27 | 128 | HISTORIC CULTURAL NORTH NC | http://empowerla.org/HCNNC | http://empowerla.org/HCNNC |
+|89 | 41 | HISTORIC HIGHLAND PARK NC | http://highlandparknc.com/ | http://empowerla.org/HHPNC |
+|78 | 29 | HOLLYWOOD HILLS WEST NC | http://www.hhwnc.org/ | http://empowerla.org/HHWNC |
+|55 | 33 | HOLLYWOOD STUDIO DISTRICT NC | http://hsdnc.org/ | http://empowerla.org/HSDNC |
+|101 | 30 | HOLLYWOOD UNITED NC | http://www.hollywoodunitednc.org/ | http://empowerla.org/HUNC |
+|87 | 48 | LA-32 NC | http://www.la32nc.org/ | http://empowerla.org/LA32 |
+|59 | 19 | LAKE BALBOA NC | http://lakebalboanc.org/ | http://empowerla.org/LBNC |
+|1 | 47 | LINCOLN HEIGHTS NC | http://www.lincolnheightsnc.org/ | http://empowerla.org/LHNC |
+|3 | 36 | LOS FELIZ NC | http://www.losfeliznc.org/ | http://empowerla.org/LFNC |
+|61 | 54 | MACARTHUR PARK NC | http://macarthurparknc.org/ | http://empowerla.org/MPNC |
+|26 | 67 | MAR VISTA CC | http://marvistacc.org/ | http://empowerla.org/MVCC |
+|66 | 73 | MID CITY NC | http://mincla.org/ | http://empowerla.org/MINC |
+|25 | 58 | MID CITY WEST CC | http://www.midcitywest.org/ | http://empowerla.org/MCWCC |
+|4 | 101 | MISSION HILLS NC | http://mhnconline.org/ | http://empowerla.org/MHNC |
+|37 | 25 | NC VALLEY VILLAGE | http://www.myvalleyvillage.com/ | http://empowerla.org/NCVV |
+|16 | 71 | NC WESTCHESTER/PLAYA | http://www.ncwpdr.org/ | http://empowerla.org/NCWP |
+|13 | 24 | NOHO NC | http://www.midtownnoho.org/ | http://empowerla.org/NOHONC |
+|68 | 22 | NOHO WEST NC | http://nohowest.org/ | http://empowerla.org/NOHOWESTNC |
+|69 | 112 | NORTH HILLS EAST | http://www.northhillseastnc.org/ | http://empowerla.org/NHENC |
+|84 | 111 | NORTH HILLS WEST NC | http://www.nhwnc.net/ | http://empowerla.org/NHWNC |
+|14 | 23 | NORTH HOLLYWOOD NORTHEAST NC | http://www.nhnenc.org/ | http://empowerla.org/NHNENC |
+|83 | 120 | NORTHRIDGE EAST | http://nenc-la.org/ | http://empowerla.org/NENC |
+|62 | 124 | NORTHRIDGE SOUTH NC | http://www.northridgesouth.org/ | http://empowerla.org/NSNC |
+|73 | 113 | NORTHRIDGE WEST | http://www.northridgewest.org/ | http://empowerla.org/NWNC |
+|24 | 94 | NORTHWEST SAN PEDRO NC | http://www.nwsanpedro.org/ | http://empowerla.org/NWSPNC |
+|105 | 127 | NORTH WESTWOOD NC | https://empowerla.org/nwwnc/ | https://empowerla.org/nwwnc/ |
+|50 | 104 | OLYMPIC PARK NC | http://opnc.org/ | http://empowerla.org/OPNC |
+|11 | 7 | PACOIMA NC | http://pacoimanc.com/ | http://empowerla.org/PNC |
+|70 | 115 | PALMS NC | http://palmsla.org/ | http://empowerla.org/PALMSNC |
+|57 | 100 | PANORAMA CITY NC | http://www.panoramacitync.org/ | http://empowerla.org/PCNC |
+|92 | 80 | PARK MESA HEIGHTS CC | http://www.pmhcc90043.org/Home.html | http://empowerla.org/PMHCC |
+|23 | 60 | P.I.C.O. NC | http://piconc.com/ | http://empowerla.org/PICO |
+|8 | 76 | PICO UNION NC | http://www.picounionnc.org/ | http://empowerla.org/PUNC |
+|46 | 114 | PORTER RANCH NC | http://www.prnc.org/ | http://empowerla.org/PRNC |
+|76 | 53 | RAMPART VILLAGE NC | http://www.rvnc.org/ | http://empowerla.org/RVNC |
+|12 | 15 | RESEDA NC | http://www.resedacouncil.org/ | http://empowerla.org/RNC |
+|79 | 26 | SHERMAN OAKS NC | http://www.shermanoaksnc.org/ | http://empowerla.org/SONC |
+|86 | 38 | SILVER LAKE NC | http://silverlakenc.org/ | http://empowerla.org/SLNC |
+|6 | 78 | SOUTH CENTRAL NC | https://www.southcentralnc.org/ | https://empowerla.org/southcentralnc/ |
+|91 | 61 | SOUTH ROBERTSON NC | http://www.soronc.org/ | http://empowerla.org/SORONC |
+|80 | 27 | STUDIO CITY NC | http://studiocitync.org/ | http://empowerla.org/SCNC |
+|7 | 10 | SUNLAND-TUJUNGA NC | http://stnc.org/ | http://empowerla.org/STNC |
+|21 | 8 | SUN VALLEY AREA NC | http://svanc.org/ | http://empowerla.org/SVANC |
+|45 | 5 | SYLMAR NC | http://www.sylmarneighborhoodcouncil.org/ | http://empowerla.org/SNC |
+|10 | 17 | TARZANA NC | http://www.tarzananc.org/ | http://empowerla.org/TNC |
+|19 | 74 | "UNITED NEIGHBORHOODS OF THE HISTORIC ARLINGTON HEIGHTS |  WEST ADAMS |  AND JEFFERSON PARK COMMUNITY" | http://www.unnc.org/index.html | http://empowerla.org/UNNC |
+|18 | 20 | VAN NUYS NC | http://www.vnnc.org/ | http://empowerla.org/VNNC |
+|29 | 68 | VENICE NC | http://www.venicenc.org/ | http://empowerla.org/VNC |
+|2 | 109 | VOICES OF 90037 | https://www.voicesnc.org | https://empowerla.org/voicesof90037/ |
+|38 | 88 | WATTS NC | http://thewattsnc.com/ | http://empowerla.org/WATTS |
+|17 | 75 | WEST ADAMS NC | http://www.westadamsnc.org/ | http://empowerla.org/WANC |
+|42 | 11 | WEST HILLS NC | http://www.westhillsnc.org/ | http://empowerla.org/WHNC |
+|64 | 97 | WESTLAKE NORTH NC | https://www.westlakenorthnc.org | https://empowerla.org/wnnc/ |
+|65 | 121 | WESTLAKE SOUTH NC | https://www.wsncla.org | https://empowerla.org/wsnc/ |
+|48 | 66 | WEST LOS ANGELES NC | http://www.wlanc.com/ | http://empowerla.org/WLANC |
+|71 | 62 | WESTSIDE NC | http://www.wncla.org/ | http://empowerla.org/WNC |
+|104 | 63 | WESTWOOD NC | http://www.wwnc.org/ | http://empowerla.org/WWNC |
+|15 | 93 | WILMINGTON NC | http://www.wilmingtonneighborhoodcouncil.com/ | http://empowerla.org/WILMINGTON |
+|85 | 55 | WILSHIRE CENTER - KOREATOWN NC | http://wcknc.org/ | http://empowerla.org/WCKNC |
+|63 | 14 | WINNETKA NC | http://www.winnetkanc.com/ | http://empowerla.org/WINNETKA |
+|47 | 16 | WOODLAND HILLS-WARNER CENTER NC | http://www.whcouncil.org/index.php | http://empowerla.org/WHWCNC |
+|93 | 125 | ZAPATA KING NC | http://www.zapatakingnc.org/ | http://empowerla.org/ZKNC |
