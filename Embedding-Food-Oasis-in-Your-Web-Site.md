@@ -35,7 +35,7 @@ For example, the following HTML page will display a minimal page with Food Oasis
 ```
 The resulting page should look like this:
 
-![image](https://user-images.githubusercontent.com/9939032/139506679-5521701d-30df-4dd2-a83f-77b3de6aaf09.png)
+<img width="1253" height="772" alt="image" src="https://github.com/user-attachments/assets/dd689e89-e058-40cd-96a7-35ff9d38f0c4" />
 
 The above code is to access the Los Angeles version of Food Oasis. You may use some of the other regions by substituting the appropriate URL, as shown on this wiki's [[Home]] Page. For example, the url for the src attribute should be "https://hi.foodoasis.net/widget" for Hawaii.
 
@@ -52,12 +52,12 @@ Will outline the South Central LA neighborhood.
 
 For example, our test page for the widget looks like this:
 
-![image](https://user-images.githubusercontent.com/9939032/169425031-4207be0a-e065-43a9-bb0d-0dfd63d087c0.png)
+<img width="1253" height="772" alt="image" src="https://github.com/user-attachments/assets/61e1a179-0b32-4b64-acac-7d5f54fe8dff" />
 where the dashed region shows the South Central Neighborhood boundary.
 
 There is a [LA City Geohub URL ](https://geohub.lacity.org/datasets/neighborhood-council-boundaries-2018/explore) that publishes the neighborhood council information.
 
-Here is a list of the neighborhood councils with their neighborhood ids that Food Oasis uses. At this time (7/2/2025), you should use the nc_id value as the neighborhoodId query string parameter, but this should be changed soon, such that the neghborhoodId in the query string matches the neighborhoodId in the following table;
+Here is a list of the neighborhood councils with their neighborhood ids that Food Oasis uses, where the neghborhoodId in the query string matches the id value in this table:
 
 |id|name                          |
 |--------|------------------------------|
