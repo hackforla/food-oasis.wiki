@@ -59,7 +59,7 @@ There is a [LA City Geohub URL ](https://geohub.lacity.org/datasets/neighborhood
 
 Here is a list of the neighborhood councils with their neighborhood ids that Food Oasis uses, where the neghborhoodId in the query string matches the id value in this table:
 
-id name | Neighborhood Council | Neighborhood Council on Food Oasis Embedding URL
+Map id | Neighborhood Council | Neighborhood Council on Food Oasis Embedding URL
 -- | -- | --
 1 | Arleta | https://la.foodoasis.net/widget?neighborhood_id=1
 2 | Arroyo Seco | https://la.foodoasis.net/widget?neighborhood_id=2
@@ -160,3 +160,5 @@ id name | Neighborhood Council | Neighborhood Council on Food Oasis Embedding UR
 97 | Winnetka | https://la.foodoasis.net/widget?neighborhood_id=97
 98 | Woodland Hills-Warner Center | https://la.foodoasis.net/widget?neighborhood_id=98
 99 | Zapata King | https://la.foodoasis.net/widget?neighborhood_id=99
+
+_The Map id above does not correspond to the Los Angeles Department of Neighborhood Empowerment Neighborhood Council ids and are specific to Food Oasis._
