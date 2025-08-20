@@ -59,104 +59,104 @@ There is a [LA City Geohub URL ](https://geohub.lacity.org/datasets/neighborhood
 
 Here is a list of the neighborhood councils with their neighborhood ids that Food Oasis uses, where the neghborhoodId in the query string matches the id value in this table:
 
-|id|name                          |
-|--------|------------------------------|
-|1      |Arleta                        |
-|2      |Arroyo Seco                   |
-|3      |Atwater Village               |
-|4      |Bel Air-Beverly Crest         |
-|5      |Boyle Heights                 |
-|6      |CANNDU                        |
-|7      |Canoga Park                   |
-|8      |Central Alameda               |
-|9      |Central Hollywood             |
-|10     |Central San Pedro             |
-|11     |Chatsworth                    |
-|12     |Coastal San Pedro             |
-|13     |Del Rey                       |
-|14     |Downtown Los Angeles          |
-|15     |Eagle Rock                    |
-|16     |East Hollywood                |
-|17     |Echo Park                     |
-|18     |Elysian Valley Riverside      |
-|19     |Empowerment Congress Central  |
-|20     |Empowerment Congress North    |
-|21     |Empowerment Congress Southeast|
-|22     |Empowerment Congress Southwest|
-|23     |Empowerment Congress West     |
-|24     |Encino                        |
-|25     |Foothill Trails District      |
-|26     |Glassell Park                 |
-|27     |Granada Hills North           |
-|28     |Granada Hills South           |
-|29     |Greater Cypress Park          |
-|30     |Greater Toluca Lake           |
-|31     |Greater Valley Glen           |
-|32     |Greater Wilshire              |
-|33     |Harbor City                   |
-|34     |Harbor Gateway North          |
-|35     |Harbor Gateway South          |
-|36     |Hermon                        |
-|37     |Arts District Little Tokyo    |
-|38     |Historic Cultural North       |
-|39     |Historic Highland Park        |
-|40     |Hollywood Hills West          |
-|41     |Hollywood Studio District     |
-|42     |Hollywood United              |
-|43     |LA32                          |
-|44     |Lake Balboa                   |
-|45     |Lincoln Heights               |
-|46     |Los Feliz                     |
-|47     |MacArthur Park                |
-|48     |Mar Vista                     |
-|49     |Mid City                      |
-|50     |Mid City West                 |
-|51     |Mission Hills                 |
-|52     |NoHo                          |
-|53     |North Hills East              |
-|54     |North Hills West              |
-|55     |North Hollywood Northeast     |
-|56     |North Hollywood West          |
-|57     |North Westwood                |
-|58     |Northridge East               |
-|59     |Northridge South              |
-|60     |Northridge West               |
-|61     |Northwest San Pedro           |
-|62     |Olympic Park                  |
-|63     |Pacoima                       |
-|64     |Palms                         |
-|65     |Panorama City                 |
-|66     |Park Mesa Heights             |
-|67     |P.I.C.O.                      |
-|68     |Pico Union                    |
-|69     |Porter Ranch                  |
-|70     |Rampart Village               |
-|71     |Reseda                        |
-|72     |Sherman Oaks                  |
-|73     |Silver Lake                   |
-|74     |South Central                 |
-|75     |South Robertson               |
-|76     |Studio City                   |
-|77     |Sun Valley                    |
-|78     |Sunland-Tujunga               |
-|79     |Sylmar                        |
-|80     |Tarzana                       |
-|81     |United Neighborhoods          |
-|82     |Valley Village                |
-|83     |Van Nuys                      |
-|84     |Venice                        |
-|85     |Voices                        |
-|86     |Watts                         |
-|87     |West Adams                    |
-|88     |West Hills                    |
-|89     |West LA - Sawtelle            |
-|90     |Westchester/Playa             |
-|91     |Westlake North                |
-|92     |Westlake South                |
-|93     |Westside                      |
-|94     |Westwood                      |
-|95     |Wilmington                    |
-|96     |Wilshire Center Koreatown     |
-|97     |Winnetka                      |
-|98     |Woodland Hills-Warner Center  |
-|99     |Zapata King                   |
+id name | Neighborhood Council | Neighborhood Council on Food Oasis Embedding URL
+-- | -- | --
+1 | Arleta | https://la.foodoasis.net/widget?neighborhood_id=1
+2 | Arroyo Seco | https://la.foodoasis.net/widget?neighborhood_id=2
+3 | Atwater Village | https://la.foodoasis.net/widget?neighborhood_id=3
+4 | Bel Air-Beverly Crest | https://la.foodoasis.net/widget?neighborhood_id=4
+5 | Boyle Heights | https://la.foodoasis.net/widget?neighborhood_id=5
+6 | CANNDU | https://la.foodoasis.net/widget?neighborhood_id=6
+7 | Canoga Park | https://la.foodoasis.net/widget?neighborhood_id=7
+8 | Central Alameda | https://la.foodoasis.net/widget?neighborhood_id=8
+9 | Central Hollywood | https://la.foodoasis.net/widget?neighborhood_id=9
+10 | Central San Pedro | https://la.foodoasis.net/widget?neighborhood_id=10
+11 | Chatsworth | https://la.foodoasis.net/widget?neighborhood_id=11
+12 | Coastal San Pedro | https://la.foodoasis.net/widget?neighborhood_id=12
+13 | Del Rey | https://la.foodoasis.net/widget?neighborhood_id=13
+14 | Downtown Los Angeles | https://la.foodoasis.net/widget?neighborhood_id=14
+15 | Eagle Rock | https://la.foodoasis.net/widget?neighborhood_id=15
+16 | East Hollywood | https://la.foodoasis.net/widget?neighborhood_id=16
+17 | Echo Park | https://la.foodoasis.net/widget?neighborhood_id=17
+18 | Elysian Valley Riverside | https://la.foodoasis.net/widget?neighborhood_id=18
+19 | Empowerment Congress Central | https://la.foodoasis.net/widget?neighborhood_id=19
+20 | Empowerment Congress North | https://la.foodoasis.net/widget?neighborhood_id=20
+21 | Empowerment Congress Southeast | https://la.foodoasis.net/widget?neighborhood_id=21
+22 | Empowerment Congress Southwest | https://la.foodoasis.net/widget?neighborhood_id=22
+23 | Empowerment Congress West | https://la.foodoasis.net/widget?neighborhood_id=23
+24 | Encino | https://la.foodoasis.net/widget?neighborhood_id=24
+25 | Foothill Trails District | https://la.foodoasis.net/widget?neighborhood_id=25
+26 | Glassell Park | https://la.foodoasis.net/widget?neighborhood_id=26
+27 | Granada Hills North | https://la.foodoasis.net/widget?neighborhood_id=27
+28 | Granada Hills South | https://la.foodoasis.net/widget?neighborhood_id=28
+29 | Greater Cypress Park | https://la.foodoasis.net/widget?neighborhood_id=29
+30 | Greater Toluca Lake | https://la.foodoasis.net/widget?neighborhood_id=30
+31 | Greater Valley Glen | https://la.foodoasis.net/widget?neighborhood_id=31
+32 | Greater Wilshire | https://la.foodoasis.net/widget?neighborhood_id=32
+33 | Harbor City | https://la.foodoasis.net/widget?neighborhood_id=33
+34 | Harbor Gateway North | https://la.foodoasis.net/widget?neighborhood_id=34
+35 | Harbor Gateway South | https://la.foodoasis.net/widget?neighborhood_id=35
+36 | Hermon | https://la.foodoasis.net/widget?neighborhood_id=36
+37 | Arts District Little Tokyo | https://la.foodoasis.net/widget?neighborhood_id=37
+38 | Historic Cultural North | https://la.foodoasis.net/widget?neighborhood_id=38
+39 | Historic Highland Park | https://la.foodoasis.net/widget?neighborhood_id=39
+40 | Hollywood Hills West | https://la.foodoasis.net/widget?neighborhood_id=40
+41 | Hollywood Studio District | https://la.foodoasis.net/widget?neighborhood_id=41
+42 | Hollywood United | https://la.foodoasis.net/widget?neighborhood_id=42
+43 | LA32 | https://la.foodoasis.net/widget?neighborhood_id=43
+44 | Lake Balboa | https://la.foodoasis.net/widget?neighborhood_id=44
+45 | Lincoln Heights | https://la.foodoasis.net/widget?neighborhood_id=45
+46 | Los Feliz | https://la.foodoasis.net/widget?neighborhood_id=46
+47 | MacArthur Park | https://la.foodoasis.net/widget?neighborhood_id=47
+48 | Mar Vista | https://la.foodoasis.net/widget?neighborhood_id=48
+49 | Mid City | https://la.foodoasis.net/widget?neighborhood_id=49
+50 | Mid City West | https://la.foodoasis.net/widget?neighborhood_id=50
+51 | Mission Hills | https://la.foodoasis.net/widget?neighborhood_id=51
+52 | NoHo | https://la.foodoasis.net/widget?neighborhood_id=52
+53 | North Hills East | https://la.foodoasis.net/widget?neighborhood_id=53
+54 | North Hills West | https://la.foodoasis.net/widget?neighborhood_id=54
+55 | North Hollywood Northeast | https://la.foodoasis.net/widget?neighborhood_id=55
+56 | North Hollywood West | https://la.foodoasis.net/widget?neighborhood_id=56
+57 | North Westwood | https://la.foodoasis.net/widget?neighborhood_id=57
+58 | Northridge East | https://la.foodoasis.net/widget?neighborhood_id=58
+59 | Northridge South | https://la.foodoasis.net/widget?neighborhood_id=59
+60 | Northridge West | https://la.foodoasis.net/widget?neighborhood_id=60
+61 | Northwest San Pedro | https://la.foodoasis.net/widget?neighborhood_id=61
+62 | Olympic Park | https://la.foodoasis.net/widget?neighborhood_id=62
+63 | Pacoima | https://la.foodoasis.net/widget?neighborhood_id=63
+64 | Palms | https://la.foodoasis.net/widget?neighborhood_id=64
+65 | Panorama City | https://la.foodoasis.net/widget?neighborhood_id=65
+66 | Park Mesa Heights | https://la.foodoasis.net/widget?neighborhood_id=66
+67 | P.I.C.O. | https://la.foodoasis.net/widget?neighborhood_id=67
+68 | Pico Union | https://la.foodoasis.net/widget?neighborhood_id=68
+69 | Porter Ranch | https://la.foodoasis.net/widget?neighborhood_id=69
+70 | Rampart Village | https://la.foodoasis.net/widget?neighborhood_id=70
+71 | Reseda | https://la.foodoasis.net/widget?neighborhood_id=71
+72 | Sherman Oaks | https://la.foodoasis.net/widget?neighborhood_id=72
+73 | Silver Lake | https://la.foodoasis.net/widget?neighborhood_id=73
+74 | South Central | https://la.foodoasis.net/widget?neighborhood_id=74
+75 | South Robertson | https://la.foodoasis.net/widget?neighborhood_id=75
+76 | Studio City | https://la.foodoasis.net/widget?neighborhood_id=76
+77 | Sun Valley | https://la.foodoasis.net/widget?neighborhood_id=77
+78 | Sunland-Tujunga | https://la.foodoasis.net/widget?neighborhood_id=78
+79 | Sylmar | https://la.foodoasis.net/widget?neighborhood_id=79
+80 | Tarzana | https://la.foodoasis.net/widget?neighborhood_id=80
+81 | United Neighborhoods | https://la.foodoasis.net/widget?neighborhood_id=81
+82 | Valley Village | https://la.foodoasis.net/widget?neighborhood_id=82
+83 | Van Nuys | https://la.foodoasis.net/widget?neighborhood_id=83
+84 | Venice | https://la.foodoasis.net/widget?neighborhood_id=84
+85 | Voices | https://la.foodoasis.net/widget?neighborhood_id=85
+86 | Watts | https://la.foodoasis.net/widget?neighborhood_id=86
+87 | West Adams | https://la.foodoasis.net/widget?neighborhood_id=87
+88 | West Hills | https://la.foodoasis.net/widget?neighborhood_id=88
+89 | West LA - Sawtelle | https://la.foodoasis.net/widget?neighborhood_id=89
+90 | Westchester/Playa | https://la.foodoasis.net/widget?neighborhood_id=90
+91 | Westlake North | https://la.foodoasis.net/widget?neighborhood_id=91
+92 | Westlake South | https://la.foodoasis.net/widget?neighborhood_id=92
+93 | Westside | https://la.foodoasis.net/widget?neighborhood_id=93
+94 | Westwood | https://la.foodoasis.net/widget?neighborhood_id=94
+95 | Wilmington | https://la.foodoasis.net/widget?neighborhood_id=95
+96 | Wilshire Center Koreatown | https://la.foodoasis.net/widget?neighborhood_id=96
+97 | Winnetka | https://la.foodoasis.net/widget?neighborhood_id=97
+98 | Woodland Hills-Warner Center | https://la.foodoasis.net/widget?neighborhood_id=98
+99 | Zapata King | https://la.foodoasis.net/widget?neighborhood_id=99
