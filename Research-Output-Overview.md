@@ -7,8 +7,8 @@ It's currently a work in progress; help us get all the current research onto the
 
 ### Research Documents by Participant Type
 
-1. **Food Seekers** (Abbreviation: FS)  
-2. **Data Validation Volunteers** (Abbreviation: DV)  
+1. **[Food Seekers]** (Abbreviation: FS)  
+2. **[Data Validation Volunteers]** (Abbreviation: DV)  
 3. **[Food Oasis team member (volunteer)](link-to-FOLATM)** (Abbreviation: FOLATM)  
    - [Program Manager] (Abbreviation: PM)    
 4. **[Other](link-to-other)**  
