@@ -1,5 +1,5 @@
 
-## Research Roadmaps & Research Plans Wiki Pages  
+### Research Roadmaps & Research Plans Wiki Pages  
 *(start here to find details about specific research)*
 
 - [Research Output Overview](link-to-overview)
@@ -11,7 +11,7 @@
 
 ---
 
-## Research Assets
+### Research Assets
 
 - [Google Drive/Research Folder](link-to-google-drive)
 - [UX Research Guides and Templates for the Team](link-to-guides)
@@ -20,7 +20,7 @@
 
 ---
 
-## Research GitHub Issues
+### Research GitHub Issues
 
 **Project Board (where you can find issues):**
 - [Project Board filtered by UI/UX research label](link-to-uiux-board)
