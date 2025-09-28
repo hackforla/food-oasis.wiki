@@ -10,11 +10,11 @@ It's currently a work in progress; help us get all the current research onto the
 1. **[Food Seekers](link-to-FS)** (Abbreviation: FS)  
 2. **[Data Validation Volunteers](link-to-DV)** (Abbreviation: DV)  
 3. **[Food Oasis team member (volunteer)](link-to-FOLATM)** (Abbreviation: FOLATM)  
-   - [Program Manager] (Abbreviation: PM)    
+   - **[Program Manager]** (Abbreviation: PM)    
 4. **[Other](link-to-other)**  
-   - [Partners] (Abbreviation: P)   
-   - [Outside Researchers] (Abbreviation: OR): Researchers outside Hack for LA  
-   - [Internal Researchers] (Abbreviation: IR): Researchers who are members of Hack for LA but not on the Food Oasis Team  
+   - **[Partners]** (Abbreviation: P)   
+   - **[Outside Researchers]** (Abbreviation: OR): Researchers outside Hack for LA  
+   - **[Internal Researchers]** (Abbreviation: IR): Researchers who are members of Hack for LA but not on the Food Oasis Team  
 
 ---
 
