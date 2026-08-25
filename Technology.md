@@ -4,6 +4,7 @@
   - [Material UI](https://material-ui.com) 
   - [Mapbox](https://visgl.github.io/react-map-gl)
   - [TypeScript](https://www.typescriptlang.org/) - used on both client and server
+  - [Playwright](https://playwright.dev/docs/intro) - for end-to-end tests
 
 - Web API Server:
   - [Node](nodejs.org)
